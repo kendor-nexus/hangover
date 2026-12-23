@@ -1,0 +1,23 @@
+# Checks on GitHub: format, lint, types and the unit, store and API tests (docs/06-cicd.md, Checks).
+# The UI tests and the image are checked before each release.
+name: Check
+
+on:
+  push:
+  pull_request:
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    name: npm run check
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      - run: npm run check

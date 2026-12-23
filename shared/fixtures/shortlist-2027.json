@@ -1,0 +1,1655 @@
+{
+  "travelDates": {
+    "from": "2027-09-23",
+    "to": "2027-09-26"
+  },
+  "destinations": [
+    {
+      "id": 1,
+      "city": "Budapest",
+      "country": "Ungarn",
+      "character": "Partystadt mit Thermalbädern",
+      "summary": "Ruinenbars im jüdischen Viertel, Thermalbäder gegen den Kater und deftige Küche. Viel Programm auf engem Raum zu mittleren Preisen.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 1.7,
+        "direct": true,
+        "airlines": [
+          "SWISS",
+          "easyJet",
+          "Wizz Air"
+        ]
+      },
+      "costs": {
+        "flight": 200,
+        "lodging": 230,
+        "food": 320,
+        "excursion": 50,
+        "totalMin": 680,
+        "totalMax": 930
+      },
+      "nightlife": "VII. Bezirk (Erzsébetváros): Szimpla Kert, Instant-Fogas mit mehreren Dancefloors, Doboz, Mazel Tov.",
+      "foodAndDrink": "Gulasch, Lángos, Pálinka und Weine aus Eger und Tokaj. Tipps: Gettó Gulyás, Mazel Tov, Grosse Markthalle.",
+      "dayTrips": [
+        {
+          "destination": "Szentendre",
+          "description": "Künstlerstädtchen an der Donau, gut für einen gemütlichen Halbtag.",
+          "travel": "Vorortbahn H5, ca. 40 Min."
+        },
+        {
+          "destination": "Eger",
+          "description": "Weinkeller im Tal der schönen Frauen, Burg und Altstadt.",
+          "travel": "Zug oder Bus, ca. 2 Std."
+        }
+      ],
+      "weather": {
+        "minC": 11,
+        "maxC": 20,
+        "description": "Mild, rund ein Viertel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab 104 CHF (Wizz Air ab BSL) bis 246 CHF (SWISS), Hotels im Mittel 243 CHF pro Person für 3 Nächte. Der Budapest-Marathon folgt erst am 9. und 10. Oktober. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 2,
+      "city": "Prag",
+      "country": "Tschechien",
+      "character": "Bierstadt mit Kultur",
+      "summary": "Bierkultur auf höchstem Niveau vor historischer Kulisse. Sehr kurzer Flug mit vier Verbindungen am Donnerstag.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 1.3,
+        "direct": true,
+        "airlines": [
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 200,
+        "lodging": 235,
+        "food": 310,
+        "excursion": 45,
+        "totalMin": 680,
+        "totalMax": 920
+      },
+      "nightlife": "Žižkov und Vinohrady für Bierlokale, Dlouhá-Strasse in der Altstadt (Roxy), Holešovice (Cross Club).",
+      "foodAndDrink": "Svíčková, Schweinshaxe, Tankbier. Tipps: Lokál Dlouhááá, U Zlatého tygra, U Fleků.",
+      "dayTrips": [
+        {
+          "destination": "Pilsen",
+          "description": "Führung durch die Brauerei Pilsner Urquell mit Degustation im Lagerkeller.",
+          "travel": "Zug, ca. 1.5 Std."
+        },
+        {
+          "destination": "Kutná Hora",
+          "description": "Silberstadt mit Knochenkapelle von Sedlec.",
+          "travel": "Zug, ca. 1 Std."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 19,
+        "description": "Mild bis kühl, knapp ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab 159 CHF, Hotels im Mittel 232 CHF pro Person für 3 Nächte. Organisierte Pub Crawls sind zwischen 22 und 6 Uhr verboten, eigene Touren sind kein Problem. Der Feiertag vom 28. September liegt nach der Reise. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 3,
+      "city": "Belgrad",
+      "country": "Serbien",
+      "character": "Partystadt am Fluss",
+      "summary": "Bekannt für Clubs auf Flussschiffen und lange Nächte. Grillküche und Rakija zu tiefen Preisen.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 1.8,
+        "direct": true,
+        "airlines": [
+          "Air Serbia",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 190,
+        "lodging": 200,
+        "food": 290,
+        "excursion": 40,
+        "totalMin": 620,
+        "totalMax": 840
+      },
+      "nightlife": "Splavovi (Clubschiffe auf Save und Donau), Barhof an der Cetinjska, Cocktail- und Craft-Beer-Bars in Dorćol.",
+      "foodAndDrink": "Ćevapi, Pljeskavica, Rakija, Kafanas mit Livemusik in der Skadarlija. Tipps: Tri Šešira, Dva Jelena.",
+      "dayTrips": [
+        {
+          "destination": "Novi Sad",
+          "description": "Festung Petrovaradin über der Donau, Altstadt und Cafés.",
+          "travel": "Schnellzug Soko, ca. 47 Min."
+        }
+      ],
+      "weather": {
+        "minC": 12,
+        "maxC": 22,
+        "description": "Angenehm mild, knapp ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 142 bis 247 CHF, Hotels im Mittel 197 CHF pro Person für 3 Nächte. Die Clubschiffe schliessen ihre Sommersaison meist Ende September, darum das Programm vorher prüfen. Kein EU-Land: Pass empfohlen, Roaming kostet extra. Der Halt in Novi Sad hat 2026 gewechselt, Fahrplan prüfen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 4,
+      "city": "Sofia",
+      "country": "Bulgarien",
+      "character": "Geheimtipp, sehr günstig",
+      "summary": "Sehr günstige Stadt mit lebendiger Barszene und Bergen vor der Haustür. Wenig überlaufen.",
+      "flight": {
+        "airports": [
+          "BSL"
+        ],
+        "hours": 2.3,
+        "direct": true,
+        "airlines": [
+          "Wizz Air"
+        ]
+      },
+      "costs": {
+        "flight": 160,
+        "lodging": 165,
+        "food": 285,
+        "excursion": 50,
+        "totalMin": 600,
+        "totalMax": 760
+      },
+      "nightlife": "Bars um Vitosha-Boulevard und Tsar-Shishman-Strasse, späte Clubs und Chalga in Studentski Grad.",
+      "foodAndDrink": "Shopska-Salat, Kebapche, Kavarma, Rakia und bulgarischer Rotwein. Tipp: Manastirska Magernitsa.",
+      "dayTrips": [
+        {
+          "destination": "Kloster Rila",
+          "description": "Bekanntestes Kloster des Landes im Gebirge, UNESCO-Welterbe.",
+          "travel": "Tour oder Minibus, ca. 2 Std."
+        },
+        {
+          "destination": "Plovdiv",
+          "description": "Römisches Theater und Ausgehviertel Kapana.",
+          "travel": "Bus, ca. 2 Std."
+        }
+      ],
+      "weather": {
+        "minC": 10,
+        "maxC": 22,
+        "description": "Meist sonnig und trocken, abends kühl."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab 117 CHF, Hotels im Mittel 150 CHF pro Person für 3 Nächte. Nur eine passende Direktverbindung, Ankunft am Donnerstag um 18.20 Uhr. Bezahlt wird seit 2026 in Euro. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 5,
+      "city": "Bukarest",
+      "country": "Rumänien",
+      "character": "Partystadt mit rauem Charme",
+      "summary": "Bars und Clubs dicht an dicht in der Altstadt Lipscani, dazu grosse Boulevards und Parks. Günstig und für viele noch unbekannt.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2.3,
+        "direct": true,
+        "airlines": [
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 215,
+        "lodging": 180,
+        "food": 290,
+        "excursion": 55,
+        "totalMin": 640,
+        "totalMax": 860
+      },
+      "nightlife": "Altstadt Lipscani mit Terrassen und Kellerclubs, Rooftop Linea / Closer to the Moon, Control Club für Konzerte und Elektronisches.",
+      "foodAndDrink": "Mici vom Grill, Sarmale, Țuică. Tipps: Caru' cu Bere, Hanu' lui Manuc.",
+      "dayTrips": [
+        {
+          "destination": "Sinaia",
+          "description": "Schloss Peleș in den Karpaten.",
+          "travel": "Zug, ca. 1.5 bis 2 Std."
+        },
+        {
+          "destination": "Therme Bukarest",
+          "description": "Grosse Badelandschaft mit Saunen und Poolbar, ideal zur Erholung.",
+          "travel": "Bus oder Taxi, ca. 30 Min."
+        }
+      ],
+      "weather": {
+        "minC": 12,
+        "maxC": 23,
+        "description": "Warm und trocken, nur etwa jeder siebte Tag mit Regen."
+      },
+      "events": "George-Enescu-Festival (klassische Musik) voraussichtlich 27. August bis 26. September 2027, Termin noch offiziell zu bestätigen.",
+      "notes": "Geprüft im Dezember 2026: Flug ab 174 CHF, Hotels im Mittel 174 CHF pro Person für 3 Nächte. Clubs füllen sich erst nach 23.30 Uhr. Taxis nur per App (Bolt, Uber). Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 6,
+      "city": "Riga",
+      "country": "Lettland",
+      "character": "Baltische Partystadt",
+      "summary": "Altstadt mit hoher Bardichte, Jugendstil und Craft-Beer-Szene. Der Ausflug zur Bobbahn ist das Besondere.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2.4,
+        "direct": true,
+        "airlines": [
+          "airBaltic"
+        ]
+      },
+      "costs": {
+        "flight": 230,
+        "lodging": 170,
+        "food": 320,
+        "excursion": 50,
+        "totalMin": 670,
+        "totalMax": 880
+      },
+      "nightlife": "Altstadt (Folkklubs Ala Pagrabs mit Livemusik), Tallinas ielas kvartāls, Miera iela mit der Brauerei Labietis.",
+      "foodAndDrink": "Graue Erbsen mit Speck, Räucherfisch, Schwarzbrot, Rigaer Balsam. Tipps: Zentralmarkt, Ala Pagrabs.",
+      "dayTrips": [
+        {
+          "destination": "Sigulda",
+          "description": "Fahrt im Sommerbob auf der Bobbahn (rund 30 EUR), dazu Burgen im Gauja-Nationalpark.",
+          "travel": "Zug, ca. 1 bis 1.25 Std."
+        },
+        {
+          "destination": "Jūrmala",
+          "description": "Ostseestrand und Holzvillen.",
+          "travel": "Zug, ca. 30 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 16,
+        "description": "Herbstlich kühl, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab 186 CHF, Hotels im Mittel 170 CHF pro Person für 3 Nächte. Nur eine Direktverbindung am Donnerstag (9.20 Uhr). Der Sommerbob fährt je nach Wetter bis September, samstags und sonntags von 12 bis 17 Uhr; Termin vorher bestätigen lassen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 7,
+      "city": "Lissabon",
+      "country": "Portugal",
+      "character": "Stadt am Meer mit Nachtleben",
+      "summary": "Barhopping im Bairro Alto, Seafood und Strände in Reichweite. Dazu Rooftops und Clubs am Tejo.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 3,
+        "direct": true,
+        "airlines": [
+          "TAP Air Portugal",
+          "SWISS",
+          "easyJet"
+        ]
+      },
+      "costs": {
+        "flight": 240,
+        "lodging": 290,
+        "food": 340,
+        "excursion": 35,
+        "totalMin": 790,
+        "totalMax": 1000
+      },
+      "nightlife": "Bairro Alto, Cais do Sodré mit der Pink Street (Pensão Amor), LX Factory, Clubs am Flussufer.",
+      "foodAndDrink": "Bacalhau, Bifana, Meeresfrüchte, Ginjinha, Pastéis de Nata. Tipps: Cervejaria Ramiro, Time Out Market.",
+      "dayTrips": [
+        {
+          "destination": "Sintra und Cascais",
+          "description": "Paläste in den Hügeln, danach Strand und Fischrestaurants.",
+          "travel": "Zug, je ca. 40 Min."
+        }
+      ],
+      "weather": {
+        "minC": 17,
+        "maxC": 26,
+        "description": "Warm und meist trocken, nur etwa jeder siebte Tag mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 175 bis 269 CHF, Hotels im Mittel 305 CHF pro Person für 3 Nächte. Flugzeit genau an der Grenze von 3 Stunden. Getränke zum Mitnehmen auf die Strasse dürfen ab 23 Uhr (Freitag und Samstag ab Mitternacht) nicht mehr verkauft werden. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 8,
+      "city": "Porto",
+      "country": "Portugal",
+      "character": "Genussstadt am Fluss",
+      "summary": "Portweinkeller, Francesinha und ein kompaktes Barviertel. Zur Reisezeit läuft im Douro-Tal in der Regel die Weinlese.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 2.7,
+        "direct": true,
+        "airlines": [
+          "easyJet"
+        ]
+      },
+      "costs": {
+        "flight": 200,
+        "lodging": 260,
+        "food": 315,
+        "excursion": 65,
+        "totalMin": 730,
+        "totalMax": 960
+      },
+      "nightlife": "Galerias: Rua Galeria de Paris und Rua Cândido dos Reis (Plano B), Maus Hábitos, Bars an der Ribeira.",
+      "foodAndDrink": "Francesinha, Tripas, Portwein, Vinho Verde. Tipps: Café Santiago, Cervejaria Brasão, Keller in Vila Nova de Gaia.",
+      "dayTrips": [
+        {
+          "destination": "Douro-Tal",
+          "description": "Weingüter mit Degustation und Bootsfahrt ab Pinhão.",
+          "travel": "Zug ca. 2.5 Std. oder geführte Tour"
+        },
+        {
+          "destination": "Guimarães",
+          "description": "Mittelalterliche Altstadt, gilt als Wiege Portugals.",
+          "travel": "Zug, ca. 1.25 Std."
+        }
+      ],
+      "weather": {
+        "minC": 15,
+        "maxC": 22,
+        "description": "Mild, etwa jeder fünfte Tag mit Regen."
+      },
+      "events": "Weinlese im Douro-Tal, üblicherweise im September (genaue Wochen je nach Jahr).",
+      "notes": "Geprüft im Dezember 2026: Flug mit easyJet ab ZRH rund 152 CHF, ab BSL 158 bis 216 CHF. Hotels im Mittel 268 CHF pro Person für 3 Nächte. Auf der Douro-Bahnlinie gab es zuletzt winterliche Sperrungen wegen Bauarbeiten, Fahrplan vorher prüfen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 9,
+      "city": "Madrid",
+      "country": "Spanien",
+      "character": "Grossstadt mit langen Nächten",
+      "summary": "Tapasmeilen, grosse Clubs und Nächte bis zum Morgen. Viele Flüge, aber Hotels nahe an der Budgetgrenze.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 2.4,
+        "direct": true,
+        "airlines": [
+          "Air Europa",
+          "Iberia",
+          "SWISS",
+          "easyJet"
+        ]
+      },
+      "costs": {
+        "flight": 250,
+        "lodging": 330,
+        "food": 350,
+        "excursion": 35,
+        "totalMin": 860,
+        "totalMax": 1000
+      },
+      "nightlife": "Malasaña und Chueca für Bars, La Latina für Tapas, Huertas, Teatro Kapital auf sieben Etagen.",
+      "foodAndDrink": "Cocido, Calamares-Sandwich, Jamón, Vermut. Tipps: Cava Baja, Sobrino de Botín, Casa Lucio.",
+      "dayTrips": [
+        {
+          "destination": "Toledo",
+          "description": "Altstadt auf dem Felsen über dem Tajo, UNESCO-Welterbe.",
+          "travel": "Schnellzug, ca. 35 Min."
+        },
+        {
+          "destination": "Segovia",
+          "description": "Römisches Aquädukt und Spanferkel.",
+          "travel": "Schnellzug, ca. 30 Min."
+        }
+      ],
+      "weather": {
+        "minC": 14,
+        "maxC": 26,
+        "description": "Sonnig und trocken, abends angenehm kühl."
+      },
+      "events": "Festival Madrid Salvaje (Rap, Urban) voraussichtlich 24. und 25. September, Termin unbestätigt.",
+      "notes": "Geprüft im Dezember 2026: Flug ab 210 CHF, ab BSL mit easyJet rund 190 CHF. Zentrale Hotels im Mittel 372 CHF pro Person für 3 Nächte, das Budget verlangt ein einfacheres Haus (ab 250 CHF). Kein Ligafussball wegen Länderspielpause. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 10,
+      "city": "Palma de Mallorca",
+      "country": "Spanien",
+      "character": "Strand- und Partystadt",
+      "summary": "Altstadt, Tapasbars und Strand an einem Ort, dazu die Partymeile Playa de Palma. Grosse Auswahl an Direktflügen.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 1.9,
+        "direct": true,
+        "airlines": [
+          "Vueling",
+          "SWISS",
+          "Edelweiss",
+          "Condor",
+          "Chair Airlines",
+          "Eurowings",
+          "easyJet"
+        ]
+      },
+      "costs": {
+        "flight": 220,
+        "lodging": 320,
+        "food": 360,
+        "excursion": 45,
+        "totalMin": 840,
+        "totalMax": 1000
+      },
+      "nightlife": "Santa Catalina für den frühen Abend, La Lonja für Tapas und Bars, Clubs am Paseo Marítimo, Playa de Palma für Partytourismus.",
+      "foodAndDrink": "Pa amb oli, Sobrassada, Tumbet, Ensaimada, Hierbas. Tipp: Mercat de Santa Catalina.",
+      "dayTrips": [
+        {
+          "destination": "Sóller und Port de Sóller",
+          "description": "Historische Holzbahn durch die Tramuntana, danach Hafen und Strand.",
+          "travel": "Bahn, ca. 1 Std."
+        },
+        {
+          "destination": "Bootstour in der Bucht",
+          "description": "Ausfahrt mit Badestopp, für Gruppen als Charter buchbar.",
+          "travel": "ab Hafen Palma"
+        }
+      ],
+      "weather": {
+        "minC": 19,
+        "maxC": 27,
+        "description": "Sommerlich warm, knapp ein Drittel der Tage mit Schauern."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab 126 CHF (Vueling), sonst meist 220 bis 310 CHF. Hotels im Mittel 381 CHF pro Person für 3 Nächte, für das Budget früh buchen. Läden verkaufen von 21.30 bis 8 Uhr keinen Alkohol, Trinken auf der Strasse kostet Bussen ab 500 EUR. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 11,
+      "city": "Neapel",
+      "country": "Italien",
+      "character": "Genussstadt, laut und echt",
+      "summary": "Ursprungsort der Pizza, Aperitivo auf der Piazza und der Vesuv vor der Tür. Kulinarisch das stärkste Ziel unter den günstigen.",
+      "flight": {
+        "airports": [
+          "BSL",
+          "ZRH"
+        ],
+        "hours": 1.8,
+        "direct": true,
+        "airlines": [
+          "easyJet",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 180,
+        "lodging": 190,
+        "food": 315,
+        "excursion": 60,
+        "totalMin": 650,
+        "totalMax": 870
+      },
+      "nightlife": "Piazza Bellini und Centro Storico, Barmeile «Baretti» in Chiaia, Quartieri Spagnoli. Mehr Bars und Piazza als Grossclubs.",
+      "foodAndDrink": "Pizza, frittierter Cuoppo, Ragù, Sfogliatella, Limoncello. Tipps: L'Antica Pizzeria da Michele, Sorbillo, Starita.",
+      "dayTrips": [
+        {
+          "destination": "Pompeji und Vesuv",
+          "description": "Ruinenstadt und Wanderung am Kraterrand.",
+          "travel": "Circumvesuviana, ca. 40 Min."
+        },
+        {
+          "destination": "Capri",
+          "description": "Insel mit Bootstour und Badebuchten.",
+          "travel": "Schnellfähre, ca. 50 Min."
+        }
+      ],
+      "weather": {
+        "minC": 17,
+        "maxC": 25,
+        "description": "Warm, knapp ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL rund 110 bis 136 CHF, ab ZRH ab 256 CHF. Rückflug ab Neapel nach BSL am Sonntag nur um 7.15 oder 11.45 Uhr. Unterkünfte (meist B&B) im Mittel 189 CHF pro Person für 3 Nächte. 2026 galt ein Verkaufsverbot für Alkohol zum Mitnehmen von 0 bis 6 Uhr, Stand 2027 offen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 12,
+      "city": "Athen",
+      "country": "Griechenland",
+      "character": "Kulturstadt mit Nachtleben",
+      "summary": "Akropolis am Tag, Rooftop-Bars und Clubs in der Nacht. Inseln sind per Fähre in unter 1.5 Stunden erreichbar.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2.6,
+        "direct": true,
+        "airlines": [
+          "Aegean",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 290,
+        "lodging": 230,
+        "food": 325,
+        "excursion": 45,
+        "totalMin": 780,
+        "totalMax": 990
+      },
+      "nightlife": "Psyrri und Monastiraki für Bars und Rooftops, Gazi für Clubs, Cocktailbars The Clumsies und Baba au Rum.",
+      "foodAndDrink": "Souvlaki, Gyros, Meze, Ouzo, Tsipouro. Tipps: Karamanlidika, Tavernen in Psyrri.",
+      "dayTrips": [
+        {
+          "destination": "Insel Ägina",
+          "description": "Hafenort, Baden, Pistazien und Aphaia-Tempel.",
+          "travel": "Fähre ab Piräus, 40 Min. bis 1.5 Std., ab rund 10 EUR pro Weg"
+        },
+        {
+          "destination": "Kap Sounion",
+          "description": "Poseidontempel über dem Meer, am besten zum Sonnenuntergang.",
+          "travel": "Bus, ca. 1.5 bis 2 Std."
+        }
+      ],
+      "weather": {
+        "minC": 17,
+        "maxC": 26,
+        "description": "Sonnig und warm, etwa jeder sechste Tag mit Regen."
+      },
+      "events": "Spartathlon (Ultralauf ab Akropolis) voraussichtlich am 25. und 26. September, Termin unbestätigt.",
+      "notes": "Geprüft im Dezember 2026: Flug 244 bis 295 CHF, Hotels im Mittel 231 CHF pro Person für 3 Nächte. Eher teurer Flug, dafür moderate Hotelpreise. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 13,
+      "city": "Split",
+      "country": "Kroatien",
+      "character": "Hafenstadt am Meer",
+      "summary": "Bars in den Mauern des Diokletianpalasts, Stadtstrand und Inseln in Reichweite. Ende September deutlich ruhiger als im Sommer.",
+      "flight": {
+        "airports": [
+          "BSL",
+          "ZRH"
+        ],
+        "hours": 1.6,
+        "direct": true,
+        "airlines": [
+          "easyJet",
+          "Edelweiss",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 215,
+        "lodging": 245,
+        "food": 330,
+        "excursion": 70,
+        "totalMin": 750,
+        "totalMax": 980
+      },
+      "nightlife": "Gassen im Diokletianpalast (Marvlvs Library Jazz Bar, Academia Ghetto Club), Riva, Strandbars an der Bačvice.",
+      "foodAndDrink": "Pašticada, Peka, gegrillter Fisch, dalmatinischer Plavac Mali. Tipps: Villa Spiza, Konoba Matejuška.",
+      "dayTrips": [
+        {
+          "destination": "Inseln Brač oder Hvar",
+          "description": "Strände und Hafenorte, für Gruppen auch als Bootscharter.",
+          "travel": "Fähre oder Katamaran, ca. 1 Std."
+        },
+        {
+          "destination": "Omiš",
+          "description": "Rafting oder Zipline in der Cetina-Schlucht.",
+          "travel": "Bus, ca. 45 Min."
+        }
+      ],
+      "weather": {
+        "minC": 16,
+        "maxC": 24,
+        "description": "Warm, knapp ein Drittel der Tage mit Regen, Meer noch badetauglich."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL rund 167 CHF, ab ZRH rund 490 CHF und damit zu teuer. Rückflug nach BSL am Sonntag schon um 8.30 Uhr. Unterkünfte im Mittel 255 CHF pro Person für 3 Nächte. Trinken auf der Strasse in der Altstadt wird gebüsst (rund 300 EUR). Die Clubsaison läuft Ende September aus. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 14,
+      "city": "Bordeaux",
+      "country": "Frankreich",
+      "character": "Wein- und Genussstadt",
+      "summary": "Weinbars, Entrecôte und Austern in eleganter Altstadt, zur Zeit der Weinlese. Eher Genuss als Party.",
+      "flight": {
+        "airports": [
+          "BSL",
+          "ZRH"
+        ],
+        "hours": 1.6,
+        "direct": true,
+        "airlines": [
+          "easyJet",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 165,
+        "lodging": 250,
+        "food": 370,
+        "excursion": 45,
+        "totalMin": 730,
+        "totalMax": 950
+      },
+      "nightlife": "Saint-Pierre für Weinbars, Place de la Victoire für Studentenbars, Bassins à flot mit dem Clubschiff IBoat.",
+      "foodAndDrink": "Entrecôte à la bordelaise, Austern aus Arcachon, Canelés. Tipps: La Tupina, Le Petit Commerce, Marché des Capucins.",
+      "dayTrips": [
+        {
+          "destination": "Saint-Émilion",
+          "description": "Weindorf mit Kellerführungen und Degustationen, UNESCO-Welterbe.",
+          "travel": "Regionalzug, ca. 40 Min."
+        },
+        {
+          "destination": "Arcachon und Dune du Pilat",
+          "description": "Höchste Wanderdüne Europas und Austernhütten.",
+          "travel": "Regionalzug, ca. 50 Min., dann Bus"
+        }
+      ],
+      "weather": {
+        "minC": 13,
+        "maxC": 23,
+        "description": "Mild, knapp 40 % der Tage mit Regen."
+      },
+      "events": "Zeit der Weinlese im Bordelais. Das Lesefest der Jurade in Saint-Émilion findet voraussichtlich kurz vorher statt, Termin unbestätigt.",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL rund 111 CHF mit guten Zeiten (Donnerstag 14.30 Uhr, Sonntag 16.45 Uhr), ab ZRH 225 CHF. Hotels im Mittel 259 CHF pro Person für 3 Nächte. Weingüter während der Lese früh anfragen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 15,
+      "city": "Dublin",
+      "country": "Irland",
+      "character": "Pubstadt",
+      "summary": "Livemusik in vielen Pubs, Guinness und Whiskey-Destillerien. Stimmungsvoll, aber teuer.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2.4,
+        "direct": true,
+        "airlines": [
+          "SWISS",
+          "Aer Lingus"
+        ]
+      },
+      "costs": {
+        "flight": 245,
+        "lodging": 300,
+        "food": 390,
+        "excursion": 35,
+        "totalMin": 870,
+        "totalMax": 1000
+      },
+      "nightlife": "Temple Bar für den Einstieg, Camden Street und Harcourt Street (Whelan's, Copper Face Jacks), The Cobblestone für echte Folkmusik.",
+      "foodAndDrink": "Irish Stew, Boxty, Fish and Chips, Stout, Whiskey. Tipps: The Brazen Head, Gallagher's Boxty House, Leo Burdock.",
+      "dayTrips": [
+        {
+          "destination": "Howth",
+          "description": "Klippenwanderung und Fischrestaurants am Hafen.",
+          "travel": "S-Bahn DART, ca. 30 Min."
+        },
+        {
+          "destination": "Glendalough und Wicklow Mountains",
+          "description": "Klosterruinen und Seen in den Bergen.",
+          "travel": "Bus oder Tour, ca. 1.5 Std."
+        }
+      ],
+      "weather": {
+        "minC": 10,
+        "maxC": 16,
+        "description": "Kühl und wechselhaft, gut 40 % der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab 198 CHF, Hotels im Mittel 319 CHF pro Person für 3 Nächte. Das Budget reicht nur mit frühzeitiger Hotelbuchung und Pubs abseits von Temple Bar. Ryanair fliegt ab BSL am Donnerstag nicht. Das Theatre Festival beginnt erst am 30. September. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 16,
+      "city": "Manchester",
+      "country": "Grossbritannien",
+      "character": "Musik- und Clubstadt",
+      "summary": "Pubs, Livemusik und Clubs mit grosser Geschichte, dazu Currys und Craft Beer. Sehr günstige Flüge ab beiden Flughäfen.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 2,
+        "direct": true,
+        "airlines": [
+          "easyJet",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 165,
+        "lodging": 240,
+        "food": 370,
+        "excursion": 35,
+        "totalMin": 700,
+        "totalMax": 930
+      },
+      "nightlife": "Northern Quarter für Bars und Konzerte (Band on the Wall), Ancoats, Deansgate mit Albert's Schloss.",
+      "foodAndDrink": "Curry auf der Curry Mile, Sunday Roast, Pies, Cask Ale. Tipps: Mackie Mayor, Rudy's Pizza.",
+      "dayTrips": [
+        {
+          "destination": "Liverpool",
+          "description": "Beatles, Docks und Cavern Club.",
+          "travel": "Zug, ca. 50 Min."
+        },
+        {
+          "destination": "Peak District",
+          "description": "Wanderung ab Edale mit Einkehr im Pub.",
+          "travel": "Zug, ca. 50 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 17,
+        "description": "Kühl, fast jeder zweite Tag mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug rund 90 CHF ab BSL, ab 104 CHF ab ZRH. Hotels im Mittel 251 CHF pro Person für 3 Nächte. Einreise nur mit Pass und elektronischer Reisegenehmigung ETA (20 GBP, im Flugbetrag eingerechnet). Kein Spiel der Premier League wegen Länderspielpause (20. September bis 5. Oktober). Die Clubreihe Warehouse Project setzt 2027 weitgehend aus. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 17,
+      "city": "Warschau",
+      "country": "Polen",
+      "character": "Moderne Grossstadt mit Barkultur",
+      "summary": "Junge Barszene, Wodkakultur und Hochhauskulisse neben wieder aufgebauter Altstadt. Weniger Partytourismus als in anderen Städten Osteuropas.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2,
+        "direct": true,
+        "airlines": [
+          "LOT",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 245,
+        "lodging": 215,
+        "food": 320,
+        "excursion": 40,
+        "totalMin": 710,
+        "totalMax": 930
+      },
+      "nightlife": "Pawilony an der Nowy Świat mit kleinen Bars im Hinterhof, Mazowiecka-Strasse für Clubs, Praga mit dem Koneser-Areal.",
+      "foodAndDrink": "Pierogi, Żurek, Schabowy, Wodka-Degustation. Tipps: Hala Koszyki, Stary Dom, Polnisches Wodkamuseum.",
+      "dayTrips": [
+        {
+          "destination": "Łódź",
+          "description": "Industriestadt mit der Ausgehmeile Piotrkowska und umgebauten Fabriken.",
+          "travel": "Zug, ca. 1.5 Std."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 18,
+        "description": "Kühl bis mild, knapp ein Drittel der Tage mit Regen."
+      },
+      "events": "Warschau-Marathon voraussichtlich am 26. September (Sonntag), Termin 2027 noch nicht offiziell bestätigt.",
+      "notes": "Geprüft im Dezember 2026: Flug ab 212 CHF (LOT) bis 334 CHF (SWISS), Hotels im Mittel 212 CHF pro Person für 3 Nächte. Läden verkaufen von 22 bis 6 Uhr keinen Alkohol, Bars sind nicht betroffen. Am Sonntag Strassensperren wegen des Marathons möglich. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 18,
+      "city": "Wien",
+      "country": "Österreich",
+      "character": "Genuss- und Kulturstadt mit Volksfest",
+      "summary": "Beisl, Heuriger und Clubs in den Stadtbahnbögen. Am Anreisetag startet im Prater die Kaiser Wiesn, das Wiener Oktoberfest.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 1.3,
+        "direct": true,
+        "airlines": [
+          "Austrian",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 265,
+        "lodging": 245,
+        "food": 360,
+        "excursion": 35,
+        "totalMin": 790,
+        "totalMax": 1000
+      },
+      "nightlife": "Festzelte der Kaiser Wiesn im Prater, Gürtelbögen (Chelsea, B72), Donaukanal, Bermudadreieck, Volksgarten.",
+      "foodAndDrink": "Schnitzel, Tafelspitz, Käsekrainer vom Würstelstand, Gemischter Satz beim Heurigen. Tipps: Schweizerhaus, Figlmüller, Naschmarkt.",
+      "dayTrips": [
+        {
+          "destination": "Bratislava",
+          "description": "Hauptstadt der Slowakei mit Burg, Altstadt und günstigem Bier.",
+          "travel": "Zug, ca. 1 Std."
+        },
+        {
+          "destination": "Wachau",
+          "description": "Weinbau an der Donau mit Heurigen in Krems und Dürnstein.",
+          "travel": "Zug bis Krems, ca. 1 Std."
+        }
+      ],
+      "weather": {
+        "minC": 11,
+        "maxC": 20,
+        "description": "Mild, knapp ein Drittel der Tage mit Regen."
+      },
+      "events": "Wiener Kaiser Wiesn im Prater vom 23. September bis 10. Oktober 2027, Eröffnung am Anreisetag.",
+      "notes": "Geprüft im Dezember 2026: Flug ab 234 CHF, Hotels im Mittel 246 CHF pro Person für 3 Nächte. Tische in den Festzelten für Gruppen früh reservieren, der Vorverkauf war im Dezember 2026 noch nicht offen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 19,
+      "city": "Brüssel",
+      "country": "Belgien",
+      "character": "Bierstadt",
+      "summary": "Hunderte Biersorten, Fritten und eine lebendige Kneipenkultur rund um die Grand-Place. Gent, Antwerpen und Brügge liegen nahe.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 1.4,
+        "direct": true,
+        "airlines": [
+          "SWISS",
+          "Brussels Airlines"
+        ]
+      },
+      "costs": {
+        "flight": 290,
+        "lodging": 250,
+        "food": 360,
+        "excursion": 35,
+        "totalMin": 820,
+        "totalMax": 1000
+      },
+      "nightlife": "Saint-Géry und Delirium Café im Zentrum, Place du Luxembourg am Donnerstag zum Feierabendbier, Flagey, Club Fuse für Techno.",
+      "foodAndDrink": "Moules-frites, Stoofvlees, Waffeln, Trappistenbier und Gueuze. Tipps: Moeder Lambic, À la Mort Subite, Brauerei Cantillon.",
+      "dayTrips": [
+        {
+          "destination": "Gent",
+          "description": "Mittelalterliche Altstadt mit Studentenkneipen am Wasser.",
+          "travel": "Zug, ca. 35 Min."
+        },
+        {
+          "destination": "Antwerpen",
+          "description": "Hafenstadt mit Brauerei De Koninck und vielen Bars.",
+          "travel": "Zug, ca. 45 Min."
+        }
+      ],
+      "weather": {
+        "minC": 11,
+        "maxC": 19,
+        "description": "Kühl bis mild, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 260 CHF auf allen fünf Verbindungen, Hotels im Mittel 252 CHF pro Person für 3 Nächte. Das Belgian Beer Weekend findet jeweils schon Anfang September statt. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 20,
+      "city": "Köln",
+      "country": "Deutschland",
+      "character": "Brauhaus- und Partystadt",
+      "summary": "Kölsch im Brauhaus, danach in die Studenten- und Szeneviertel. Kürzester Flug der Liste und ohne Sprachbarriere.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 1.2,
+        "direct": true,
+        "airlines": [
+          "Eurowings"
+        ]
+      },
+      "costs": {
+        "flight": 235,
+        "lodging": 195,
+        "food": 350,
+        "excursion": 30,
+        "totalMin": 700,
+        "totalMax": 930
+      },
+      "nightlife": "Zülpicher Viertel, Belgisches Viertel, Friesenviertel, Ehrenfeld, Bootshaus in Deutz-Mülheim für Elektronisches.",
+      "foodAndDrink": "Himmel un Ääd, Halver Hahn, Sauerbraten, Kölsch. Tipps: Päffgen, Lommerzheim, Früh, Gaffel am Dom.",
+      "dayTrips": [
+        {
+          "destination": "Düsseldorf",
+          "description": "Altstadt mit Altbier-Hausbrauereien, der bewusste Gang zum Rivalen.",
+          "travel": "Zug, ca. 30 Min."
+        },
+        {
+          "destination": "Drachenfels bei Königswinter",
+          "description": "Burgruine über dem Rhein, Wanderung oder Zahnradbahn.",
+          "travel": "Regionalzug, ca. 50 Min."
+        }
+      ],
+      "weather": {
+        "minC": 11,
+        "maxC": 19,
+        "description": "Mild, ein Drittel der Tage mit Regen."
+      },
+      "events": "Fotomesse Imaging World voraussichtlich 24. bis 26. September, Digitalmesse DMEXCO am 22. und 23. September.",
+      "notes": "Geprüft im Dezember 2026: Flug ab 218 CHF, Hotels im Mittel 181 CHF pro Person für 3 Nächte. Wegen der beiden Messen können die Hotelpreise noch steigen, früh buchen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 21,
+      "city": "Edinburgh",
+      "country": "Grossbritannien",
+      "character": "Pub- und Whiskystadt",
+      "summary": "Pubs mit Folkmusik in der Altstadt, Whisky-Degustationen und die Highlands in Reichweite. Stimmungsvoll, aber am oberen Rand des Budgets.",
+      "flight": {
+        "airports": [
+          "BSL",
+          "ZRH"
+        ],
+        "hours": 2.3,
+        "direct": true,
+        "airlines": [
+          "easyJet",
+          "Edelweiss"
+        ]
+      },
+      "costs": {
+        "flight": 225,
+        "lodging": 310,
+        "food": 380,
+        "excursion": 50,
+        "totalMin": 860,
+        "totalMax": 1000
+      },
+      "nightlife": "Grassmarket und Cowgate für Pubs und Clubs, Rose Street für Pub-Touren, Sandy Bell's für Folk.",
+      "foodAndDrink": "Haggis, Fish and Chips, Cullen Skink, Single Malt. Tipps: The Devil's Advocate, Oink, Johnnie Walker Princes Street.",
+      "dayTrips": [
+        {
+          "destination": "Highlands",
+          "description": "Geführte Tour mit Landschaft, Burg und Destillerie.",
+          "travel": "Tourbus, ganzer Tag"
+        },
+        {
+          "destination": "Glasgow",
+          "description": "Musikstadt mit günstigeren Pubs.",
+          "travel": "Zug, ca. 50 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 15,
+        "description": "Kühl und wechselhaft, rund 40 % der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL rund 168 CHF (Abflug Donnerstag 17.40 Uhr), ab ZRH 477 CHF und damit zu teuer. Unterkünfte im Mittel 328 CHF pro Person für 3 Nächte, dazu 5 % Tourismusabgabe. Einreise nur mit Pass und Reisegenehmigung ETA (20 GBP, im Flugbetrag eingerechnet). Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 22,
+      "city": "Stockholm",
+      "country": "Schweden",
+      "character": "Szenestadt am Wasser",
+      "summary": "Bars auf Södermalm, Clubs am Stureplan und Schärenfahrten. Nordisch, stilvoll und am oberen Rand des Budgets.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2.5,
+        "direct": true,
+        "airlines": [
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 285,
+        "lodging": 255,
+        "food": 390,
+        "excursion": 30,
+        "totalMin": 860,
+        "totalMax": 1000
+      },
+      "nightlife": "Södermalm mit SoFo und Götgatan für Bars und Craft Beer, Stureplan für Clubs, Hornstull.",
+      "foodAndDrink": "Köttbullar, Hering, Toast Skagen, Aquavit. Tipps: Meatballs for the People, Pelikan, Östermalms Saluhall.",
+      "dayTrips": [
+        {
+          "destination": "Vaxholm in den Schären",
+          "description": "Schifffahrt durch den Schärengarten zur Festungsinsel.",
+          "travel": "Schiff, ca. 1 bis 1.25 Std."
+        },
+        {
+          "destination": "Uppsala",
+          "description": "Universitätsstadt mit Dom und Studentenkneipen.",
+          "travel": "Zug, ca. 40 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 16,
+        "description": "Frisch, aber oft trocken, ein Viertel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 250 CHF auf allen drei Verbindungen, Hotels im Mittel 274 CHF pro Person für 3 Nächte. Alkohol ist teuer. Das grosse Bier- und Whiskyfestival fand zuletzt erst im Oktober statt. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 23,
+      "city": "London",
+      "country": "Grossbritannien",
+      "character": "Weltstadt mit grösster Auswahl",
+      "summary": "Pubs, Clubs, Konzerte und Küchen aus aller Welt. Günstige Flüge, dafür teure Nächte und Getränke.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 1.7,
+        "direct": true,
+        "airlines": [
+          "easyJet"
+        ]
+      },
+      "costs": {
+        "flight": 205,
+        "lodging": 310,
+        "food": 420,
+        "excursion": 35,
+        "totalMin": 870,
+        "totalMax": 1000
+      },
+      "nightlife": "Soho und Shoreditch für Bars, Camden für Livemusik, Brixton, Club Fabric in Farringdon.",
+      "foodAndDrink": "Sunday Roast, Pies, Curry, Cask Ale. Tipps: Borough Market, Brick Lane, Bermondsey Beer Mile.",
+      "dayTrips": [
+        {
+          "destination": "Brighton",
+          "description": "Seebad mit Pier, Pubs und Nachtleben.",
+          "travel": "Zug, ca. 1 Std."
+        },
+        {
+          "destination": "Oxford",
+          "description": "Colleges und historische Pubs.",
+          "travel": "Zug, ca. 1 Std."
+        }
+      ],
+      "weather": {
+        "minC": 11,
+        "maxC": 19,
+        "description": "Mild und wechselhaft, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab 115 CHF (ZRH–Luton), nach Gatwick 119 bis 165 CHF. Hotels im Mittel 323 CHF pro Person für 3 Nächte. Das Budget reicht nur mit einfachem Hotel. Einreise nur mit Pass und Reisegenehmigung ETA (20 GBP, im Flugbetrag eingerechnet). Kein Spiel der Premier League wegen Länderspielpause. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 24,
+      "city": "Berlin",
+      "country": "Deutschland",
+      "character": "Clubhauptstadt",
+      "summary": "Europas bekannteste Clubszene mit Nächten bis Montagmorgen. Wegen des Marathons wird das Wochenende voll und teuer.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 1.5,
+        "direct": true,
+        "airlines": [
+          "SWISS",
+          "Eurowings",
+          "easyJet"
+        ]
+      },
+      "costs": {
+        "flight": 185,
+        "lodging": 380,
+        "food": 365,
+        "excursion": 30,
+        "totalMin": 870,
+        "totalMax": 1000
+      },
+      "nightlife": "Friedrichshain (Berghain, Simon-Dach-Strasse), Kreuzberg, Neukölln mit der Weserstrasse, Tresor in Mitte.",
+      "foodAndDrink": "Döner, Currywurst, Eisbein, Berliner Weisse. Tipps: Markthalle Neun, Curry 36, Zur letzten Instanz.",
+      "dayTrips": [
+        {
+          "destination": "Potsdam",
+          "description": "Schloss Sanssouci und Holländisches Viertel.",
+          "travel": "S-Bahn, ca. 40 Min."
+        },
+        {
+          "destination": "Spreewald",
+          "description": "Kahnfahrt durch die Kanäle bei Lübbenau.",
+          "travel": "Regionalzug, ca. 1 Std."
+        }
+      ],
+      "weather": {
+        "minC": 10,
+        "maxC": 19,
+        "description": "Mild, knapp ein Drittel der Tage mit Regen."
+      },
+      "events": "Berlin-Marathon am Sonntag, 26. September 2027.",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL 109 bis 154 CHF, ab ZRH ab 174 CHF. Hotels wegen des Marathons im Mittel rund 390 CHF pro Person für 3 Nächte, günstigste geprüfte Option 287 CHF. Am Sonntag sind viele Strassen gesperrt. Bei den grossen Clubs ist der Einlass für Männergruppen schwierig, besser in kleinen Gruppen anstehen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 25,
+      "city": "Rom",
+      "country": "Italien",
+      "character": "Kulturstadt mit Genuss",
+      "summary": "Antike am Tag, Trattorien und Barviertel am Abend. Flüge gehören zu den günstigsten der Liste.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 1.6,
+        "direct": true,
+        "airlines": [
+          "easyJet"
+        ]
+      },
+      "costs": {
+        "flight": 175,
+        "lodging": 300,
+        "food": 355,
+        "excursion": 35,
+        "totalMin": 760,
+        "totalMax": 1000
+      },
+      "nightlife": "Trastevere für Bars, Testaccio und Ostiense für Clubs, Pigneto und San Lorenzo für ein jüngeres Publikum.",
+      "foodAndDrink": "Carbonara, Cacio e pepe, Supplì, Saltimbocca. Tipps: Roscioli, Da Enzo al 29, Flavio al Velavevodetto.",
+      "dayTrips": [
+        {
+          "destination": "Frascati und Castelli Romani",
+          "description": "Weinorte in den Hügeln mit Porchetta und offenen Weinkellern.",
+          "travel": "Regionalzug, ca. 30 Min."
+        },
+        {
+          "destination": "Ostia Antica",
+          "description": "Ruinen der antiken Hafenstadt, danach ans Meer.",
+          "travel": "Bahn, ca. 40 Min."
+        }
+      ],
+      "weather": {
+        "minC": 16,
+        "maxC": 26,
+        "description": "Warm, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab ZRH rund 107 bis 124 CHF, ab BSL rund 161 CHF. Unterkünfte im Mittel 305 CHF pro Person für 3 Nächte, zusätzlich fällt eine Citytaxe an. Vatikan und Kolosseum vorab buchen. Kein Ligafussball wegen Länderspielpause. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 26,
+      "city": "Zagreb",
+      "country": "Kroatien",
+      "character": "Gemütliche Barstadt, günstig",
+      "summary": "Lange Barstrassen mitten im Zentrum, Craft Beer und kaum Partytouristen. Preislich unter den günstigsten Zielen der Liste.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 1.3,
+        "direct": true,
+        "airlines": [
+          "Croatia Airlines",
+          "Ryanair"
+        ]
+      },
+      "costs": {
+        "flight": 225,
+        "lodging": 165,
+        "food": 300,
+        "excursion": 45,
+        "totalMin": 630,
+        "totalMax": 850
+      },
+      "nightlife": "Tkalčićeva und Opatovina für Bars, Clubs und Strandbars am Jarun-See (Saison bis September).",
+      "foodAndDrink": "Štrukli, Ćevapi, Schwarzer Risotto, Rakija. Tipps: La Štruk, Markt Dolac, Vinodol.",
+      "dayTrips": [
+        {
+          "destination": "Plitvicer Seen",
+          "description": "Nationalpark mit Wasserfällen und Holzstegen, UNESCO-Welterbe.",
+          "travel": "Bus oder Tour, ca. 2 bis 2.5 Std."
+        },
+        {
+          "destination": "Samobor",
+          "description": "Kleinstadt mit Cremeschnitten und Wanderwegen.",
+          "travel": "Bus, ca. 40 Min."
+        }
+      ],
+      "weather": {
+        "minC": 11,
+        "maxC": 20,
+        "description": "Mild, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab ZRH 193 CHF. Ab BSL mit Ryanair rund 150 CHF, der Rückflug geht dort aber am Sonntag schon um 5.45 Uhr. Unterkünfte (viele Apartments) im Mittel 144 CHF pro Person für 3 Nächte. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 27,
+      "city": "Sarajevo",
+      "country": "Bosnien und Herzegowina",
+      "character": "Geheimtipp mit Geschichte",
+      "summary": "Osmanische Altstadt, Grillküche und schräge Bars zu tiefen Preisen. Eher Atmosphäre und Kneipen als Grossclubs.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 1.6,
+        "direct": true,
+        "airlines": [
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 305,
+        "lodging": 175,
+        "food": 265,
+        "excursion": 45,
+        "totalMin": 690,
+        "totalMax": 900
+      },
+      "nightlife": "Zlatna Ribica (Kultbar voller Antiquitäten), Sloga für Rockkonzerte und DJs, City Pub mit Livemusik.",
+      "foodAndDrink": "Ćevapi, Burek, Begova čorba, bosnischer Kaffee, Bier der Sarajevska pivara. Tipps: Željo, Inat Kuća.",
+      "dayTrips": [
+        {
+          "destination": "Mostar",
+          "description": "Alte Brücke mit Brückenspringern, schöne Bahnfahrt durch die Neretva-Schlucht.",
+          "travel": "Zug, ca. 2 Std."
+        },
+        {
+          "destination": "Trebević",
+          "description": "Seilbahn zur verlassenen Olympia-Bobbahn von 1984.",
+          "travel": "Seilbahn ab Altstadt"
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 20,
+        "description": "Mild am Tag, kühl in der Nacht, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 277 CHF, nur eine Direktverbindung am Donnerstag (7.15 Uhr). Hotels im Mittel 173 CHF pro Person für 3 Nächte. Teuerster Flug der Liste, dafür tiefe Preise vor Ort. Manche Lokale in der Altstadt schenken keinen Alkohol aus. Kein EU-Land: Pass empfohlen, Roaming kostet extra. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 28,
+      "city": "Oslo",
+      "country": "Norwegen",
+      "character": "Szenestadt am Fjord",
+      "summary": "Bars in Grünerløkka, Saunen am Hafenbecken und der Fjord vor der Tür. Günstig im Anflug, sehr teuer beim Bier.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 2.3,
+        "direct": true,
+        "airlines": [
+          "Norwegian",
+          "SWISS",
+          "Scandinavian Airlines"
+        ]
+      },
+      "costs": {
+        "flight": 185,
+        "lodging": 270,
+        "food": 430,
+        "excursion": 35,
+        "totalMin": 830,
+        "totalMax": 1000
+      },
+      "nightlife": "Grünerløkka und Vulkan für Bars, Youngstorget und Torggata für Clubs und Cocktails (Himkok), Blå am Fluss für Konzerte.",
+      "foodAndDrink": "Frische Crevetten, Lachs, Rentier, Pølser, Aquavit. Tipps: Mathallen, Syverkiosken.",
+      "dayTrips": [
+        {
+          "destination": "Oslofjord",
+          "description": "Schifffahrt zu den Inseln oder schwimmende Sauna mit Sprung ins Wasser.",
+          "travel": "Fähre ab Aker Brygge, 10 bis 60 Min."
+        },
+        {
+          "destination": "Holmenkollen",
+          "description": "Skisprungschanze mit Aussicht über Stadt und Fjord.",
+          "travel": "U-Bahn, ca. 30 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 15,
+        "description": "Kühl, rund 40 % der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug mit Norwegian 122 CHF ab ZRH und 135 CHF ab BSL, Ankunft aber erst um 23 Uhr. SWISS fliegt früher, kostet aber 372 CHF. Hotels im Mittel 281 CHF pro Person für 3 Nächte. Ein Bier im Lokal kostet rund 10 CHF (Schätzung). Das Oslo Business Forum endet am Anreisetag. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 29,
+      "city": "Helsinki",
+      "country": "Finnland",
+      "character": "Saunastadt am Meer",
+      "summary": "Bars in Kallio, Saunen am Wasser und eine Fähre nach Tallinn. So lassen sich zwei Städte in einem Wochenende besuchen.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2.75,
+        "direct": true,
+        "airlines": [
+          "Finnair"
+        ]
+      },
+      "costs": {
+        "flight": 285,
+        "lodging": 230,
+        "food": 395,
+        "excursion": 45,
+        "totalMin": 850,
+        "totalMax": 1000
+      },
+      "nightlife": "Kallio für günstigere Bars und Livemusik, Club Kuudes Linja, Kamppi und Zentrum für grosse Clubs, Löyly mit Sauna und Terrasse.",
+      "foodAndDrink": "Lachssuppe, Rentier, Karelische Piroggen, Lonkero. Tipps: Alte Markthalle, Zetor.",
+      "dayTrips": [
+        {
+          "destination": "Tallinn",
+          "description": "Mittelalterliche Altstadt von Estland mit deutlich günstigeren Bars.",
+          "travel": "Fähre, ca. 2 bis 2.5 Std., ab rund 20 EUR pro Weg"
+        },
+        {
+          "destination": "Suomenlinna",
+          "description": "Seefestung auf mehreren Inseln, UNESCO-Welterbe.",
+          "travel": "Fähre, ca. 15 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 14,
+        "description": "Herbstlich kühl, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 246 bis 262 CHF, Hotels im Mittel 229 CHF pro Person für 3 Nächte. Alkohol ist teuer. Manche Clubs lassen erst ab 20 Jahren oder älter ein. Für Tallinn die Fähre früh buchen, am Wochenende steigen die Preise. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 30,
+      "city": "Kopenhagen",
+      "country": "Dänemark",
+      "character": "Bier- und Foodstadt",
+      "summary": "Craft Beer im Fleischerviertel, Streetfood und kurze Wege mit dem Velo. Nur mit einfachem Hotel im Budget.",
+      "flight": {
+        "airports": [
+          "BSL",
+          "ZRH"
+        ],
+        "hours": 1.8,
+        "direct": true,
+        "airlines": [
+          "easyJet",
+          "SWISS",
+          "Scandinavian Airlines"
+        ]
+      },
+      "costs": {
+        "flight": 195,
+        "lodging": 245,
+        "food": 415,
+        "excursion": 30,
+        "totalMin": 800,
+        "totalMax": 1000
+      },
+      "nightlife": "Kødbyen in Vesterbro (Warpigs), Nørrebro mit Mikkeller und Brus, Bars am Nyhavn und in der Altstadt.",
+      "foodAndDrink": "Smørrebrød, Pølser, Zimtschnecken, Aquavit. Tipps: Torvehallerne, Streetfood-Markt Reffen.",
+      "dayTrips": [
+        {
+          "destination": "Malmö",
+          "description": "Über die Öresundbrücke nach Schweden, Altstadt und Streetfood.",
+          "travel": "Zug, ca. 40 Min."
+        },
+        {
+          "destination": "Helsingør",
+          "description": "Schloss Kronborg, der Schauplatz von Hamlet.",
+          "travel": "Zug, ca. 45 Min."
+        }
+      ],
+      "weather": {
+        "minC": 12,
+        "maxC": 17,
+        "description": "Kühl und windig, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL mit easyJet 120 bis 158 CHF, ab ZRH 244 CHF. Gut bewertete zentrale Hotels kosten im Mittel 425 CHF pro Person für 3 Nächte und sprengen das Budget. Einfache Häuser gibt es von 167 bis 221 CHF. Früh buchen. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 31,
+      "city": "Birmingham",
+      "country": "Grossbritannien",
+      "character": "Industriestadt mit Clubviertel",
+      "summary": "Alte Fabrikhallen voller Bars in Digbeth, Balti-Currys und Pubs aus der Zeit der Peaky Blinders. Wenig touristisch und bezahlbar.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 1.75,
+        "direct": true,
+        "airlines": [
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 245,
+        "lodging": 225,
+        "food": 365,
+        "excursion": 35,
+        "totalMin": 760,
+        "totalMax": 980
+      },
+      "nightlife": "Digbeth mit Bars in Lagerhallen und dem O2 Institute, Broad Street als Clubmeile, Jewellery Quarter mit The Jam House.",
+      "foodAndDrink": "Balti-Curry, Pies, Cask Ale. Tipps: Shababs, Digbeth Dining Club, The Old Crown.",
+      "dayTrips": [
+        {
+          "destination": "Black Country Living Museum",
+          "description": "Nachgebaute Industriestadt mit Pub, Drehort von Peaky Blinders.",
+          "travel": "Zug und Bus, ca. 45 Min."
+        },
+        {
+          "destination": "Stratford-upon-Avon",
+          "description": "Shakespeares Geburtsort mit Fachwerk und Pubs am Fluss.",
+          "travel": "Zug, ca. 50 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 17,
+        "description": "Kühl, fast jeder zweite Tag mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 191 CHF, nur eine Direktverbindung am Donnerstag (17.15 Uhr). Hotels im Mittel 228 CHF pro Person für 3 Nächte. Einreise nur mit Pass und Reisegenehmigung ETA (20 GBP, im Flugbetrag eingerechnet). Kein Spiel der Premier League wegen Länderspielpause. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 32,
+      "city": "Liverpool",
+      "country": "Grossbritannien",
+      "character": "Musik- und Ausgehstadt",
+      "summary": "Cavern Club, Hafen und eines der dichtesten Ausgehviertel Englands. Anreise über Manchester mit direktem Zug.",
+      "flight": {
+        "airports": [
+          "ZRH",
+          "BSL"
+        ],
+        "hours": 2,
+        "direct": true,
+        "airlines": [
+          "easyJet",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 205,
+        "lodging": 280,
+        "food": 365,
+        "excursion": 30,
+        "totalMin": 790,
+        "totalMax": 1000
+      },
+      "nightlife": "Mathew Street mit dem Cavern Club, Concert Square und Ropewalks für Bars, Baltic Triangle für Clubs in Lagerhallen.",
+      "foodAndDrink": "Scouse-Eintopf, Fish and Chips, Sunday Roast. Tipps: Baltic Market, The Philharmonic Dining Rooms.",
+      "dayTrips": [
+        {
+          "destination": "Chester",
+          "description": "Stadt mit römischen Mauern und Fachwerkgalerien.",
+          "travel": "Zug, ca. 45 Min."
+        },
+        {
+          "destination": "Crosby Beach",
+          "description": "Hundert Eisenfiguren von Antony Gormley im Watt.",
+          "travel": "S-Bahn, ca. 20 Min."
+        }
+      ],
+      "weather": {
+        "minC": 10,
+        "maxC": 16,
+        "description": "Kühl und windig, fast jeder zweite Tag mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug nach Manchester rund 90 CHF ab BSL und ab 104 CHF ab ZRH, danach direkter Zug ab Flughafen in ca. 1 Std. 20 Min. (im Flugbetrag eingerechnet). Hotels im Mittel 292 CHF pro Person für 3 Nächte. Einreise nur mit Pass und Reisegenehmigung ETA (20 GBP, eingerechnet). Kein Spiel der Premier League wegen Länderspielpause, Führungen durch das Stadion Anfield sind eine Alternative. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 33,
+      "city": "Cluj-Napoca",
+      "country": "Rumänien",
+      "character": "Studentenstadt in Siebenbürgen",
+      "summary": "Junge Barszene, günstige Küche und ein Salzbergwerk mit Riesenrad unter Tage. Für viele noch unbekannt.",
+      "flight": {
+        "airports": [
+          "ZRH"
+        ],
+        "hours": 2,
+        "direct": true,
+        "airlines": [
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 205,
+        "lodging": 140,
+        "food": 285,
+        "excursion": 45,
+        "totalMin": 600,
+        "totalMax": 790
+      },
+      "nightlife": "Strada Piezișă als Studentenmeile, Bars um den Unirii-Platz, Form Space für Konzerte und Clubnächte.",
+      "foodAndDrink": "Varză à la Cluj, Mici, Ciorbă, Țuică. Tipps: Roata, Casa Boema.",
+      "dayTrips": [
+        {
+          "destination": "Salzbergwerk Turda",
+          "description": "Unterirdischer Vergnügungspark mit Riesenrad und Ruderbooten.",
+          "travel": "Bus, ca. 40 Min., dann Ortsbus"
+        },
+        {
+          "destination": "Turda-Schlucht",
+          "description": "Wanderung durch eine Kalkschlucht, gut mit dem Bergwerk kombinierbar.",
+          "travel": "Tour oder Taxi, ca. 45 Min."
+        }
+      ],
+      "weather": {
+        "minC": 9,
+        "maxC": 19,
+        "description": "Mild am Tag, kühl in der Nacht, gut ein Viertel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug 164 CHF, nur eine Direktverbindung am Donnerstag (7 Uhr). Ab BSL gibt es am Sonntag keinen direkten Rückflug. Unterkünfte im Mittel 128 CHF pro Person für 3 Nächte. Das Semester beginnt erst um den Oktoberanfang, die Studentenbars können ruhiger sein. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 34,
+      "city": "Tirana",
+      "country": "Albanien",
+      "character": "Aufsteiger auf dem Balkan",
+      "summary": "Bunte Hauptstadt mit dem Ausgehviertel Blloku, Bunkermuseen und Bergen am Stadtrand. Eines der günstigsten Ziele der Liste.",
+      "flight": {
+        "airports": [
+          "BSL",
+          "ZRH"
+        ],
+        "hours": 2,
+        "direct": true,
+        "airlines": [
+          "Wizz Air",
+          "SWISS"
+        ]
+      },
+      "costs": {
+        "flight": 160,
+        "lodging": 145,
+        "food": 290,
+        "excursion": 50,
+        "totalMin": 600,
+        "totalMax": 760
+      },
+      "nightlife": "Blloku mit Radio Bar, Nouvelle Vague und Hemingway Bar, Clubs ab Mitternacht, Markt Pazari i Ri für den frühen Abend.",
+      "foodAndDrink": "Byrek, Tavë kosi, Qofte, Raki. Tipps: Oda, Mullixhiu.",
+      "dayTrips": [
+        {
+          "destination": "Kruja",
+          "description": "Burg und Basar, Heimat des Nationalhelden Skanderbeg.",
+          "travel": "Minibus, ca. 45 Min."
+        },
+        {
+          "destination": "Berat",
+          "description": "Stadt der tausend Fenster mit bewohnter Burg, UNESCO-Welterbe.",
+          "travel": "Bus, ca. 2 bis 2.5 Std."
+        }
+      ],
+      "weather": {
+        "minC": 15,
+        "maxC": 25,
+        "description": "Warm, gut ein Drittel der Tage mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL 112 CHF (Donnerstag 10.05 Uhr), ab ZRH 355 CHF. Hotels im Mittel 130 CHF pro Person für 3 Nächte. Bargeld mitnehmen, kleine Bars nehmen oft keine Karten. Kein EU-Land: Pass empfohlen, Roaming kostet extra. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    },
+    {
+      "id": 35,
+      "city": "Skopje",
+      "country": "Nordmazedonien",
+      "character": "Skurriler Geheimtipp",
+      "summary": "Osmanischer Basar neben monumentalen Statuen, dazu Grilllokale und Rotwein. Sehr günstig, eher Kneipen als Clubs.",
+      "flight": {
+        "airports": [
+          "BSL"
+        ],
+        "hours": 2.2,
+        "direct": true,
+        "airlines": [
+          "Wizz Air"
+        ]
+      },
+      "costs": {
+        "flight": 210,
+        "lodging": 150,
+        "food": 275,
+        "excursion": 40,
+        "totalMin": 600,
+        "totalMax": 790
+      },
+      "nightlife": "Debar Maalo mit Strassenbars und Tavernen, Alter Basar für Weinbars und Livemusik am frühen Abend.",
+      "foodAndDrink": "Tavče gravče, Kebapi, Shopska-Salat, Skopsko-Bier, Rotwein Vranec. Tipps: Destan, Pivnica An.",
+      "dayTrips": [
+        {
+          "destination": "Matka-Schlucht",
+          "description": "Stausee mit Bootsfahrt, Höhle und Klöstern.",
+          "travel": "Bus oder Taxi, ca. 30 bis 45 Min."
+        },
+        {
+          "destination": "Weinregion Tikveš",
+          "description": "Grösstes Weingebiet des Landes mit Degustation.",
+          "travel": "Tour, ca. 1.25 Std."
+        }
+      ],
+      "weather": {
+        "minC": 13,
+        "maxC": 24,
+        "description": "Warm und meist trocken, jeder fünfte Tag mit Regen."
+      },
+      "events": "",
+      "notes": "Geprüft im Dezember 2026: Flug ab BSL 168 CHF, nur eine Direktverbindung am Donnerstag (14.05 Uhr). Hotels im Mittel 146 CHF pro Person für 3 Nächte. Die Clubszene ist klein, im Basar schliessen viele Lokale um 23 Uhr. Kein EU-Land: Pass empfohlen, Roaming kostet extra. Kosten geschätzt, Lokaltipps und Ausflugszeiten nicht einzeln geprüft."
+    }
+  ]
+}

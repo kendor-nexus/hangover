@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en-US" data-app="hangover">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="robots" content="noindex, nofollow" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+    <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
+    <meta name="theme-color" content="#fcfcfb" />
+    <title>hangover</title>
+    <script>
+      // Colour scheme before the first paint: the choice of this device, else the system (UI draft).
+      (function () {
+        var chosen = localStorage.getItem('hangover.theme');
+        var dark = chosen ? chosen === 'dark' : matchMedia('(prefers-color-scheme: dark)').matches;
+        document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+        // The system bars follow the chosen scheme, not the system (web/src/theme.ts).
+        document.querySelector('meta[name="theme-color"]').content = dark ? '#292927' : '#fcfcfb';
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

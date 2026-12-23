@@ -1,0 +1,9 @@
+# Markdown keeps tables without padding (docs/01-devplan.md, Form); Prettier would pad them.
+*.md
+docs/
+.claude/
+.claude-sessions/
+tmp/
+shared/fixtures/
+package-lock.json
+e2e/test-results/

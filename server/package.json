@@ -1,0 +1,20 @@
+{
+  "name": "@hangover/server",
+  "version": "0.0.0-dev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "vite build",
+    "typecheck": "tsc -p .",
+    "test": "node --test \"src/**/*.test.ts\""
+  },
+  "dependencies": {
+    "@fastify/static": "11.0.0",
+    "@hangover/shared": "0.0.0-dev",
+    "@modelcontextprotocol/sdk": "1.32.2",
+    "exceljs": "4.4.0",
+    "fastify": "5.12.9",
+    "pdfmake": "0.3.16",
+    "zod": "4.6.7"
+  }
+}

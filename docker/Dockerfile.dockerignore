@@ -1,0 +1,10 @@
+# Only what the build stage copies; everything else stays out of the context.
+*
+!package.json
+!package-lock.json
+!tsconfig.base.json
+!shared/
+!server/
+!web/
+**/node_modules
+**/dist

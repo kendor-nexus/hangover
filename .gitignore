@@ -1,0 +1,22 @@
+# Claude Code: local settings and tool results.
+.claude/settings.local.json
+.claude-sessions/*/tool-results/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+
+# Local runtime data (databases, uploads)
+/data/
+/docker/data/
+
+# Operating system
+Thumbs.db
+.DS_Store
+
+# Dependencies, build output and results of the browser tests
+node_modules/
+dist/
+*.tsbuildinfo
+e2e/test-results/

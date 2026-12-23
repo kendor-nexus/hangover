@@ -1,0 +1,31 @@
+# Template for running hangover on your own server (docs/06-cicd.md, Environment variables).
+# Copy it, set BASE_URL to your address, then start from the repository root:
+#   docker compose -f docker/compose.example.yml up -d --build
+# The first administrator link appears in the log: docker compose -f docker/compose.example.yml logs
+
+services:
+  hangover:
+    build:
+      context: ..
+      dockerfile: docker/Dockerfile
+    image: hangover:local
+    container_name: hangover
+    restart: unless-stopped
+    environment:
+      # Address in links and the only origin allowed for changes; behind a reverse proxy with TLS.
+      BASE_URL: https://hangover.example.org
+      TZ: Europe/Zurich
+    # Same hardening as in production: read-only, no Linux capabilities, no privilege escalation.
+    read_only: true
+    cap_drop:
+      - ALL
+    security_opt:
+      - 'no-new-privileges:true'
+    mem_limit: 384m
+    pids_limit: 256
+    volumes:
+      # Database, files and backups in docker/data; the folder must belong to UID 1000 (user node in the image).
+      - ./data:/data
+    ports:
+      # Only for the reverse proxy on the same host, which terminates TLS.
+      - '127.0.0.1:3000:3000'

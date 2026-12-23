@@ -1,0 +1,2142 @@
+/* Accent amber of hangover, values from the UI draft; the design system in design/ has no accent. */
+:root {
+  /* Spacing of cards and rows: the rule for lists and tables in a card computes with these. */
+  --card-pad: 16px;
+  --head-gap: 12px;
+  --stack-gap: 16px;
+  --cell-pad: 8px;
+  --accent: #b54708;
+  --accent-ink: #93390a;
+  --accent-wash: #fbe8da;
+  --on-accent: #ffffff;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme='light']) {
+    --accent: #f2935c;
+    --accent-ink: #f6ab80;
+    --accent-wash: #3d2415;
+    --on-accent: #1a1a19;
+  }
+}
+:root[data-theme='dark'] {
+  --accent: #f2935c;
+  --accent-ink: #f6ab80;
+  --accent-wash: #3d2415;
+  --on-accent: #1a1a19;
+}
+
+/* From the UI draft (docs/02-spec-ui.html): building blocks missing in the design system. */
+
+@layer base {
+  button,
+  input,
+  select,
+  textarea {
+    font: inherit;
+  }
+  h2,
+  h3,
+  p,
+  ul,
+  ol,
+  dl,
+  dd {
+    margin: 0;
+    padding: 0;
+  }
+  ul,
+  ol {
+    list-style: none;
+  }
+}
+.stack {
+  display: grid;
+  gap: var(--stack-gap);
+  align-content: start;
+  min-width: 0;
+}
+.row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.row > .right {
+  margin-left: auto;
+}
+.quiet {
+  color: var(--ink-2);
+}
+/* One line, cut with an ellipsis. */
+.truncate {
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* A link set as a note keeps the grey of the note; the link colour of the package would win. */
+.ui-link.ui-note {
+  color: var(--ink-3);
+}
+.full {
+  width: 100%;
+}
+.columns {
+  display: grid;
+  gap: 16px;
+  align-items: start;
+}
+.ui-mobilebar .ui-btn {
+  border-color: transparent;
+  background: transparent;
+}
+.btn-large {
+  height: 44px;
+  padding: 0 18px;
+}
+@media (max-width: 767px) {
+  /* Scoped to page heads, so the page without access keeps its title. */
+  .ui-pagehead .ui-pagehead__title {
+    display: none;
+  }
+  .ui-pagehead {
+    margin-bottom: 12px;
+  }
+  .ui-pagehead__lead,
+  .ui-pagehead:not(:has(.ui-pagehead__actions)) {
+    display: none;
+  }
+  .ui-btn {
+    height: 44px;
+  }
+  .ui-btn--sm {
+    height: 36px;
+  }
+  .ui-btn--icon {
+    width: 44px;
+  }
+  .ui-input {
+    height: 44px;
+    font-size: 16px;
+  }
+}
+@media (min-width: 1024px) {
+  .columns--main {
+    grid-template-columns: minmax(0, 1.6fr) minmax(300px, 1fr);
+  }
+  .columns--equal {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* People: initials in a circle */
+.initials {
+  display: inline-grid;
+  place-items: center;
+  flex-shrink: 0;
+  width: 28px;
+  height: 28px;
+  font-size: 12px;
+  font-weight: 600;
+  color: var(--ink-2);
+  background: var(--sunk);
+  border: 1px solid var(--line);
+  border-radius: 50%;
+}
+.initials--missing {
+  color: var(--warn);
+  background: var(--warn-wash);
+  border-style: dashed;
+  border-color: var(--warn);
+}
+.people {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 6px;
+  min-height: 28px;
+}
+
+/* Cover picture */
+.cover {
+  position: relative;
+  overflow: hidden;
+  height: 200px;
+  border-radius: var(--radius-lg);
+}
+.cover > svg {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+}
+.cover__text {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 48px 16px 14px;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(10, 8, 20, 0.82));
+}
+.cover__text h1 {
+  margin: 0;
+  font-size: 24px;
+  line-height: 30px;
+}
+.cover__text p {
+  min-height: 20px;
+}
+.cover__days {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  padding: 4px 12px;
+  font-weight: 600;
+  font-variant-numeric: tabular-nums;
+  color: #fff;
+  background: rgba(10, 8, 20, 0.62);
+  border-radius: var(--radius-full);
+}
+@media (min-width: 768px) {
+  .cover {
+    height: 260px;
+  }
+  .cover__text {
+    padding: 64px 24px 20px;
+  }
+  .cover__text h1 {
+    font-size: 30px;
+    line-height: 36px;
+  }
+}
+
+/* Steps of a weekend: each step as wide as its name plus an equal share of the rest, so a long
+   name such as Destination keeps its word on a phone; a step draws the line from its left edge to
+   its circle, the step before it the rest, so the line stays whole with unequal widths. */
+.steps {
+  display: flex;
+}
+.steps li {
+  position: relative;
+  flex: 1 1 auto;
+  display: grid;
+  justify-items: center;
+  gap: 4px;
+  font-size: 11px;
+  line-height: 14px;
+  color: var(--ink-3);
+  text-align: center;
+}
+.steps li::before,
+.steps li::after {
+  content: '';
+  position: absolute;
+  top: 11px;
+  height: 2px;
+  background: var(--line);
+}
+.steps li::before {
+  right: 50%;
+  left: 0;
+}
+.steps li::after {
+  right: 0;
+  left: 50%;
+}
+.steps li:first-child::before,
+.steps li:last-child::after {
+  display: none;
+}
+.steps li.done::before,
+.steps li.now::before,
+.steps li:has(+ li.done)::after,
+.steps li:has(+ li.now)::after {
+  background: var(--accent);
+}
+.steps i {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 24px;
+  height: 24px;
+  font-style: normal;
+  font-size: 12px;
+  font-weight: 600;
+  background: var(--surface);
+  border: 2px solid var(--line-strong);
+  border-radius: 50%;
+}
+.steps .done i {
+  color: var(--on-accent);
+  background: var(--accent);
+  border-color: var(--accent);
+}
+.steps .now i {
+  color: var(--accent-ink);
+  border-color: var(--accent);
+}
+.steps .now {
+  font-weight: 600;
+  color: var(--ink);
+}
+@media (max-width: 767px) {
+  .steps {
+    margin-inline: -10px;
+  }
+}
+@media (min-width: 768px) {
+  .steps li {
+    font-size: 13px;
+    line-height: 18px;
+  }
+}
+
+/* Cards (N8): the inner padding of a card counts once. A list or table in a card, directly or
+   in its stack, keeps towards the edge of the card, its head and its neighbours only the space
+   between two of its rows (2 x --row-space): it pulls in by what the gap there and its own padding
+   add beyond that. So the margin above and below is never larger than that space; row heights stay. */
+.ui-card {
+  padding: var(--card-pad);
+}
+.ui-card__head {
+  margin-bottom: var(--head-gap);
+}
+.ui-table,
+.ui-card :has(> .ui-table:only-child) {
+  --row-space: var(--cell-pad);
+  --row-inset: var(--row-space);
+}
+.ui-table td {
+  padding-block: var(--row-space);
+}
+.ui-card
+  > .stack
+  > :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty):not(:first-child) {
+  margin-top: calc(2 * var(--row-space) - var(--row-inset) - var(--stack-gap));
+}
+.ui-card
+  > .stack
+  > :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty):not(:last-child) {
+  margin-bottom: calc(2 * var(--row-space) - var(--row-inset) - var(--stack-gap));
+}
+.ui-card__head
+  + :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty),
+.ui-card__head
+  + .stack
+  > :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty):first-child {
+  margin-top: calc(2 * var(--row-space) - var(--row-inset) - var(--head-gap));
+}
+.ui-card
+  > :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty):first-child,
+.ui-card
+  > .stack:first-child
+  > :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty):first-child {
+  margin-top: calc(2 * var(--row-space) - var(--row-inset) - var(--card-pad));
+}
+.ui-card
+  > :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty):last-child,
+.ui-card
+  > .stack:last-child
+  > :is(
+    .list,
+    .history,
+    .rank,
+    .shares,
+    .payers,
+    .refused,
+    .ui-table,
+    :has(> .ui-table:only-child)
+  ):not(:empty):last-child {
+  margin-bottom: calc(2 * var(--row-space) - var(--row-inset) - var(--card-pad));
+}
+/* In a stack the gap already separates a profile from what stands above it. */
+.stack > .profile {
+  margin-top: 0;
+}
+
+/* Lists */
+/* --row-space: space of a row above and below its content; --row-inset: the part of it that is the
+   row's own padding. The rule for lists in a card reads both. */
+.list {
+  --row-space: 6px;
+  --row-inset: var(--row-space);
+}
+.list > li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  min-height: 52px;
+  padding: var(--row-space) 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.list > li:last-child {
+  border-bottom: 0;
+}
+.list .center {
+  flex: 1;
+  min-width: 0;
+}
+.list .center > b {
+  display: block;
+  overflow: hidden;
+  font-weight: 500;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.list .ui-num {
+  text-align: right;
+}
+.button-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 52px;
+  padding: var(--row-space, 6px) 0;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.list > li:has(> .button-row) {
+  padding: 0;
+}
+.button-row:hover {
+  background: var(--sunk);
+  box-shadow:
+    -8px 0 0 var(--sunk),
+    8px 0 0 var(--sunk);
+}
+.button-row:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+  border-radius: var(--radius-md);
+}
+
+/* Choice in one row, same width in every state */
+.choice {
+  display: grid;
+  grid-auto-columns: minmax(0, 1fr);
+  grid-auto-flow: column;
+  overflow: hidden;
+  border: 1px solid var(--line-strong);
+  border-radius: var(--radius-md);
+}
+.choice button {
+  height: 44px;
+  padding: 0 4px;
+  color: var(--ink-2);
+  background: var(--surface);
+  border: 0;
+  border-left: 1px solid var(--line);
+  cursor: pointer;
+}
+.choice button:first-child {
+  border-left: 0;
+}
+.choice button[aria-pressed='true'] {
+  color: var(--on-accent);
+  background: var(--accent);
+  box-shadow: 0 0 0 0.4px var(--on-accent) inset;
+}
+.choice button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -4px;
+}
+.choice button:disabled {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+
+/* Thumbnails */
+.thumbnail {
+  flex: none;
+  width: 44px;
+  height: 44px;
+  overflow: hidden;
+  border-radius: var(--radius-md);
+}
+.thumbnail > svg {
+  width: 100%;
+  height: 100%;
+}
+
+/* Forms */
+.ui-check {
+  min-height: 32px;
+  cursor: pointer;
+}
+.ui-check input {
+  flex: none;
+  width: 18px;
+  height: 18px;
+}
+.hint {
+  min-height: 18px;
+}
+
+/* Page without access */
+.door {
+  display: grid;
+  place-content: center;
+  justify-items: center;
+  gap: 16px;
+  min-height: 100dvh;
+  padding: 24px;
+  text-align: center;
+}
+.door p {
+  max-width: 36ch;
+}
+.code {
+  padding: 12px;
+  overflow: auto;
+  max-height: 180px;
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 18px;
+  background: var(--sunk);
+  border-radius: var(--radius-md);
+}
+
+/* Selected weekend: always visible in the sidebar and in the title bar on the phone */
+.weekend-picker {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+  padding: 8px;
+  color: inherit;
+  text-align: left;
+  background: var(--ground);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+}
+.weekend-picker:hover {
+  background: var(--sunk);
+}
+.weekend-picker .thumbnail {
+  width: 36px;
+  height: 36px;
+}
+.weekend-picker .center {
+  flex: 1;
+  min-width: 0;
+}
+.weekend-picker b,
+.weekend-picker .ui-note {
+  display: block;
+}
+.weekend-title {
+  flex: 1;
+  min-width: 0;
+  height: 52px;
+  padding: 0;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.weekend-title b {
+  display: block;
+  font-size: 15px;
+  line-height: 20px;
+  font-weight: 600;
+}
+.weekend-title span {
+  display: flex;
+  align-items: center;
+  gap: 3px;
+  font-size: 12px;
+  line-height: 16px;
+  color: var(--ink-3);
+}
+.weekend-picker:focus-visible,
+.weekend-title:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 1px;
+  border-radius: var(--radius-md);
+}
+
+/* Login code (F1.5): the draft does not show it, it follows the style of .code and .door */
+.login-code {
+  padding: 12px 16px;
+  font-family: var(--font-mono);
+  font-size: 28px;
+  line-height: 40px;
+  letter-spacing: 0.08em;
+  text-align: center;
+  white-space: nowrap;
+  background: var(--sunk);
+  border-radius: var(--radius-md);
+}
+.code-field {
+  display: grid;
+  place-items: center;
+  gap: 4px;
+  min-height: 88px;
+}
+.door form {
+  display: grid;
+  gap: 12px;
+  width: min(280px, 100%);
+}
+.door form .ui-input {
+  font-family: var(--font-mono);
+  text-align: center;
+  text-transform: uppercase;
+}
+
+/* Picture of a weekend: as the svg of the draft, wrapped in a span (web/src/picture.tsx) */
+.cover__picture {
+  position: absolute;
+  inset: 0;
+}
+.cover__picture > svg {
+  width: 100%;
+  height: 100%;
+}
+.selection {
+  display: inline-flex;
+  flex: none;
+  width: 16px;
+  height: 16px;
+}
+
+/* Date poll and responses (draft: date poll) */
+.poll {
+  table-layout: fixed;
+}
+.poll th:first-child {
+  width: 30%;
+}
+.poll th,
+.poll td {
+  text-align: center;
+}
+.poll th:first-child,
+.poll td:first-child {
+  text-align: left;
+}
+.answer {
+  display: inline-grid;
+  place-items: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+}
+.answer--yes {
+  color: var(--ok);
+  background: var(--ok-wash);
+}
+.answer--ifneeded {
+  color: var(--warn);
+  background: var(--warn-wash);
+  font-weight: 600;
+}
+.answer--no {
+  color: var(--crit);
+  background: var(--crit-wash);
+}
+.answer--open {
+  color: var(--ink-3);
+  border: 1px dashed var(--line-strong);
+}
+.table {
+  overflow-x: auto;
+}
+/* Same width for every answer, so a changed answer moves nothing (N8). */
+.response-badge {
+  min-width: 112px;
+  justify-content: center;
+}
+.ui-tab .tick {
+  display: inline-block;
+  width: 16px;
+  vertical-align: -2px;
+}
+
+/* Without connection (draft: .net): fixed at the bottom, so it moves nothing (N8) */
+.offline-bar {
+  position: fixed;
+  right: 16px;
+  bottom: 16px;
+  left: calc(var(--sidebar-width) + 16px);
+  z-index: 10;
+  max-width: 560px;
+  box-shadow: var(--shadow-overlay);
+}
+@media (max-width: 767px) {
+  .offline-bar {
+    right: 8px;
+    bottom: calc(var(--bottom-nav-height) + 8px + env(safe-area-inset-bottom, 0px));
+    left: 8px;
+  }
+}
+body:has(.offline-bar) > .ui-toast {
+  bottom: 84px;
+}
+@media (max-width: 767px) {
+  body:has(.offline-bar) > .ui-toast {
+    bottom: calc(var(--bottom-nav-height) + 84px + env(safe-area-inset-bottom, 0px));
+  }
+}
+/* The menu bar grows by the bottom system inset, so the content keeps its gap above it (N4); the design system leaves the inset out. */
+@media (max-width: 767px) {
+  .ui-content {
+    padding-bottom: calc(var(--bottom-nav-height) + 24px + env(safe-area-inset-bottom, 0px));
+  }
+}
+
+/* Open entries: number on the app mark and dashed outlines, none of them takes room (N8) */
+.badge-count {
+  position: relative;
+  display: inline-flex;
+  flex-shrink: 0;
+}
+.badge-count__number {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  min-width: 18px;
+  height: 18px;
+  padding: 0 4px;
+  font-size: 11px;
+  font-weight: 600;
+  line-height: 14px;
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+  color: var(--surface);
+  background: var(--ink);
+  border: 2px solid var(--surface);
+  border-radius: 9px;
+}
+.response-badge--pending,
+.answer--pending {
+  outline: 1px dashed var(--ink-3);
+  outline-offset: 2px;
+}
+
+/* Program: days with entries, four side by side on the desktop (docs/02-spec-ui.html) */
+.days {
+  display: grid;
+  gap: 16px;
+  align-items: start;
+}
+@media (min-width: 1024px) {
+  .days {
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+  }
+}
+@media (min-width: 768px) and (max-width: 1023px) {
+  .days {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+/*
+ * The times of a day share one column that is as wide as the widest of them, so the titles stand on
+ * one line whatever the clock («9:05» or «10:45 PM», F12.3) and whatever the font; a fixed width
+ * was too narrow for «10:45 PM» in a wider font. The entries take over the columns of the day as a
+ * subgrid.
+ */
+.day {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  column-gap: 10px;
+}
+.day > h2 {
+  grid-column: 1 / -1;
+  margin-bottom: 8px;
+  font-size: var(--type-section-title-size);
+}
+.day > h2 span {
+  font-weight: 400;
+  color: var(--ink-3);
+}
+.entry {
+  display: grid;
+  grid-column: 1 / -1;
+  grid-template-columns: subgrid;
+  gap: 2px 10px;
+  width: 100%;
+  min-height: 78px;
+  margin-bottom: 8px;
+  padding: 10px 12px;
+  color: inherit;
+  text-align: left;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+}
+.entry:hover {
+  background: var(--sunk);
+}
+.entry:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.entry > .ui-num {
+  font-weight: 600;
+  white-space: nowrap;
+}
+.entry b {
+  font-weight: 600;
+}
+.entry__foot {
+  grid-column: 2;
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 20px;
+  font-size: var(--type-caption-size);
+  color: var(--ink-3);
+}
+.entry__foot .ui-icon {
+  width: 14px;
+  height: 14px;
+}
+.entry__foot span {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+.profile {
+  display: grid;
+  grid-template-columns: max-content minmax(0, 1fr);
+  gap: 4px 16px;
+  margin: 0;
+}
+.profile dt {
+  color: var(--ink-3);
+}
+.profile dd {
+  margin: 0;
+  overflow-wrap: anywhere;
+}
+
+/* Quick access to the own document and display at full size */
+.quick {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  width: 100%;
+  min-height: 68px;
+  padding: 12px 16px;
+  color: var(--on-accent);
+  text-align: left;
+  background: var(--accent);
+  border: 0;
+  border-radius: var(--radius-lg);
+  cursor: pointer;
+}
+.quick:hover {
+  background: var(--accent-ink);
+}
+.quick:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.quick span {
+  flex: 1;
+}
+.quick b {
+  font-size: 17px;
+  line-height: 24px;
+}
+/* Full size always light, so the code stays readable in the dark color scheme */
+.full-size {
+  --surface: #ffffff;
+  --ink: #0b0b0b;
+  --ink-2: #52514e;
+  --ink-3: #6b6963;
+  --line: #e1e0d9;
+  color-scheme: light;
+  width: 100vw;
+  max-width: 100vw;
+  height: 100dvh;
+  max-height: 100dvh;
+  margin: 0;
+  border: 0;
+  border-radius: 0;
+  color: var(--ink);
+  background: #ffffff;
+}
+.full-size[open] {
+  display: flex;
+  flex-direction: column;
+}
+.full-size .ui-dialog__body {
+  flex: 1;
+  max-height: none;
+  padding: 0;
+  overflow: auto;
+}
+.receipt-full {
+  display: grid;
+  gap: 8px;
+  max-width: 900px;
+  min-height: 100%;
+  margin: 0 auto;
+  padding: 8px;
+  align-content: start;
+}
+.pdf-pages {
+  display: grid;
+  gap: 8px;
+}
+.pdf-page {
+  width: 100%;
+  background: #ffffff;
+  border: 1px solid var(--line);
+}
+.pdf-page canvas {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.receipt-picture {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+/* Choose file: the field sits invisibly inside the button */
+.file-button {
+  position: relative;
+  cursor: pointer;
+}
+.file-button:focus-within {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.file-button[aria-disabled='true'] {
+  opacity: 0.5;
+  cursor: default;
+}
+.file {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  opacity: 0;
+  cursor: pointer;
+}
+/* Fieldset that only disables its controls without connection and changes no layout (N8) */
+.offline-disabled {
+  min-width: 0;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+
+/* Destination finding: swipe cards, ranking, choice and result (docs/02-spec-ui.html, Destination) */
+.swipe {
+  display: grid;
+  gap: 16px;
+  justify-items: center;
+}
+.swipe-head {
+  width: min(100%, 420px);
+}
+.swipe-head .row {
+  margin-bottom: 6px;
+}
+.card-field {
+  position: relative;
+  width: min(100%, 420px);
+  height: 486px;
+  touch-action: pan-y;
+  /* The card shows less of its fact sheet the less room it has, see the container queries below. */
+  container: swipe-card / size;
+}
+@media (max-width: 767px) {
+  /*
+   * F4.27: card and buttons lie between title bar and menu bar without scrolling. The card is as high
+   * as the window less what stands around it. Above it: title bar (53), page padding (16), tabs (38),
+   * gap, button for all destinations (44, less 8 of negative margin), gap, head of the round (88),
+   * gap, progress (28), gap. Below it: gap, buttons (52), gap, menu bar. The values belong to the
+   * compact spacing of the preliminary round below. The sum above holds for the fonts of the draft
+   * only: with wider glyphs a tab wraps to a second row, so the component measures where the card
+   * starts and sets `--above` on the card itself (Preliminary.tsx); the sum is what counts until then.
+   * The gap of 8 px above the buttons absorbs differences in the line heights of the browsers: a card
+   * that comes out too high pushes the sticky buttons up into it. The height is 100svh, not 100dvh: in a browser tab dvh changes while
+   * scrolling when the address bar collapses, and the card would show and hide fact rows (N8); svh
+   * stays put and in the installed app equals the app area.
+   */
+  .card-field {
+    --above: calc(
+      env(safe-area-inset-top, 0px) + 53px + 16px + 38px + 8px + 36px + 8px + 88px + 8px + 28px +
+        8px
+    );
+    --below: calc(8px + 52px + 8px + var(--bottom-nav-height) + env(safe-area-inset-bottom, 0px));
+    height: clamp(220px, calc(100svh - var(--above) - var(--below)), 486px);
+  }
+  /* Preliminary round: closer spacing, and the missing persons stay on one line, so the height of the head never changes (N8). */
+  .ui-content:has(.swipe:not([hidden] *)) {
+    --stack-gap: 8px;
+  }
+  .ui-content:has(.swipe:not([hidden] *)) > .ui-tabs {
+    margin-bottom: 0;
+  }
+  /* The button for all destinations has no frame; its touch target reaches into the gaps around it. */
+  .ui-content:has(.swipe:not([hidden] *)) > .stack > .row:first-child {
+    margin-block: -4px;
+  }
+  .ui-content:has(.swipe:not([hidden] *)) .round-head {
+    padding: 12px;
+  }
+  .ui-content:has(.swipe:not([hidden] *)) .round-head .missing {
+    margin-top: 6px;
+  }
+  /* Title and deadline stay in one row of two lines at most, in every language (N8). */
+  .ui-content:has(.swipe:not([hidden] *)) .round-head > .row:first-child {
+    flex-wrap: nowrap;
+    min-height: 28px;
+  }
+  .ui-content:has(.swipe:not([hidden] *)) .round-head > .row:first-child > b {
+    flex: none;
+  }
+  .ui-content:has(.swipe:not([hidden] *)) .round-head .deadline {
+    flex: 1 1 0;
+    justify-content: flex-end;
+    min-width: 0;
+    font-size: 13px;
+    line-height: 14px;
+    text-align: right;
+  }
+  .ui-content:has(.swipe:not([hidden] *)) .round-head .missing,
+  .ui-content:has(.swipe:not([hidden] *)) .round-head .people {
+    flex-wrap: nowrap;
+  }
+  /* From seven persons on, the initials overlap like a stack so that eight still fit next to the label. */
+  .ui-content:has(.swipe:not([hidden] *)) .round-head .people:has(> :nth-child(7)) {
+    gap: 0;
+  }
+  .ui-content:has(.swipe:not([hidden] *)) .round-head .people:has(> :nth-child(7)) > * + * {
+    margin-left: -8px;
+  }
+  .swipe {
+    gap: 8px;
+  }
+}
+.destination-card {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.destination-card--top {
+  cursor: grab;
+  box-shadow: var(--shadow-overlay);
+}
+.destination-card--bottom {
+  transform: scale(0.96) translateY(12px);
+  opacity: 0.7;
+}
+.destination-picture {
+  position: relative;
+  flex: 1;
+  min-height: 80px;
+  overflow: hidden;
+  background: var(--sunk);
+}
+.destination-picture > img,
+.destination-picture > .destination-picture__drawing {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.destination-picture__drawing > svg {
+  display: block;
+  width: 100%;
+  height: 100%;
+}
+.destination-picture__name {
+  position: absolute;
+  inset: auto 0 0;
+  padding: 36px 16px 10px;
+  color: #fff;
+  background: linear-gradient(transparent, rgba(10, 8, 20, 0.8));
+}
+.destination-picture__name b {
+  display: block;
+  font-size: 22px;
+  line-height: 28px;
+}
+.destination-picture__credit {
+  position: absolute;
+  top: 8px;
+  right: 8px;
+  max-width: calc(100% - 140px);
+  padding: 1px 8px;
+  font-size: 11px;
+  line-height: 16px;
+  color: #fff;
+  background: rgba(10, 8, 20, 0.6);
+  border-radius: var(--radius-full);
+}
+.destination-card__more {
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  height: 24px;
+  padding: 0 10px;
+  font: inherit;
+  font-size: 12px;
+  color: #fff;
+  background: rgba(10, 8, 20, 0.6);
+  border: 0;
+  border-radius: var(--radius-full);
+  cursor: pointer;
+}
+.destination-card__more:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.destination-card__text {
+  flex: none;
+  padding: 12px 16px;
+  overflow: hidden;
+}
+.destination-card__text > p {
+  height: 60px;
+  overflow: hidden;
+}
+.profile {
+  display: grid;
+  grid-template-columns: 104px minmax(0, 1fr);
+  margin-top: 8px;
+}
+.profile--full {
+  grid-template-columns: 136px minmax(0, 1fr);
+}
+.profile__row {
+  display: contents;
+}
+.profile dt,
+.profile dd {
+  min-width: 0;
+  margin: 0;
+  padding: 4px 0;
+  border-top: 1px solid var(--line-soft);
+}
+.profile dt {
+  color: var(--ink-3);
+}
+.destination-card .profile dd,
+.destination-card .profile dt,
+.ui-card .profile:not(.profile--full) dd,
+.ui-card .profile:not(.profile--full) dt {
+  height: 27px;
+  padding: 3px 0;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+/* Below the height of the full fact sheet the card keeps its picture and shows fewer lines and rows. */
+@container swipe-card (max-height: 339px) {
+  .destination-card__text > p {
+    display: -webkit-box;
+    height: 40px;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+  }
+  .destination-card .profile__row:nth-child(n + 4) {
+    display: none;
+  }
+  .destination-picture__name {
+    overflow: hidden;
+    text-overflow: ellipsis;
+    white-space: nowrap;
+  }
+}
+@container swipe-card (max-height: 254px) {
+  .destination-card .profile__row:nth-child(n + 3) {
+    display: none;
+  }
+}
+.excursions {
+  display: grid;
+  gap: 4px;
+}
+.stamp {
+  position: absolute;
+  /* Invisible until a swipe, it must not catch the taps of the card. */
+  pointer-events: none;
+  top: 24px;
+  padding: 4px 14px;
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 32px;
+  background: var(--surface);
+  border: 3px solid;
+  border-radius: 10px;
+  opacity: 0;
+}
+.stamp--yes {
+  left: 20px;
+  color: var(--ok);
+  transform: rotate(-12deg);
+}
+.stamp--no {
+  right: 20px;
+  color: var(--crit);
+  transform: rotate(12deg);
+}
+.swipe-buttons {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  width: min(100%, 420px);
+}
+@media (max-width: 767px) {
+  .swipe-buttons {
+    position: sticky;
+    bottom: calc(var(--bottom-nav-height) + 8px + env(safe-area-inset-bottom, 0px));
+    z-index: 3;
+  }
+}
+.swipe-buttons .ui-btn {
+  justify-content: center;
+  height: 52px;
+  font-size: 16px;
+  font-weight: 600;
+}
+.swipe-buttons .btn-yes {
+  color: var(--ok);
+  border-color: var(--ok);
+}
+.swipe-buttons .btn-no {
+  color: var(--crit);
+  border-color: var(--crit);
+}
+.progress {
+  width: 100%;
+  height: 6px;
+  overflow: hidden;
+  background: var(--line);
+  border-radius: 3px;
+}
+/* The filled part of the three bars: round, photo upload and share of a category. */
+.progress > span,
+.track > span {
+  display: block;
+  height: 100%;
+  background: var(--accent);
+  border-radius: inherit;
+}
+.progress > span {
+  transition: width 0.2s;
+}
+@media (prefers-reduced-motion: reduce) {
+  .progress > span {
+    transition: none;
+  }
+}
+.round-head .quiet {
+  margin-top: 4px;
+}
+.round-head .missing {
+  min-height: 28px;
+  margin-top: 10px;
+}
+.deadline {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+}
+@media (max-width: 767px) {
+  .round-text--swipe {
+    display: none;
+  }
+}
+.rating {
+  flex: none;
+  width: 132px;
+}
+.wrap {
+  flex-wrap: wrap;
+}
+.rank {
+  --row-space: 4px;
+  --row-inset: 0px;
+  display: grid;
+  gap: calc(2 * var(--row-space));
+}
+.rank > li {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  height: 64px;
+  padding: 0 10px;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.rank > li.dragging {
+  position: relative;
+  border-color: var(--accent);
+  box-shadow: var(--shadow-overlay);
+}
+.rank .place {
+  width: 22px;
+  font-size: 18px;
+  font-weight: 700;
+  font-variant-numeric: tabular-nums;
+  text-align: center;
+}
+.rank .center {
+  flex: 1;
+  min-width: 0;
+}
+.rank .center b {
+  display: block;
+}
+.rank .center .ui-note {
+  display: block;
+}
+.rank .arrows {
+  display: none;
+}
+@media (min-width: 768px) {
+  .rank .arrows {
+    display: flex;
+    gap: 4px;
+  }
+}
+.handle {
+  display: grid;
+  place-items: center;
+  width: 32px;
+  height: 44px;
+  color: var(--ink-3);
+  background: none;
+  border: 0;
+  cursor: grab;
+  touch-action: none;
+}
+.btn-veto {
+  justify-content: center;
+  width: 84px;
+}
+.btn-veto[aria-pressed='true'] {
+  color: var(--on-crit);
+  background: var(--crit);
+  border-color: var(--crit);
+}
+.rank-foot {
+  margin-top: 16px;
+}
+/* The note takes a fixed share, so its length never moves the button to another line (N8). */
+.rank-foot > .ui-note {
+  flex: 1 1 220px;
+  min-width: 0;
+}
+/* «Vote» and «Save change» take the same width in every font (N8). */
+.equal-width {
+  display: inline-grid;
+}
+.equal-width > * {
+  grid-area: 1 / 1;
+  text-align: center;
+}
+.equal-width > [aria-hidden='true'] {
+  visibility: hidden;
+}
+.voted.invisible {
+  visibility: hidden;
+}
+.choice-button {
+  flex: none;
+  width: 110px;
+}
+.btn-full {
+  justify-content: center;
+  width: 100%;
+}
+.thumbnail > img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.winner-card {
+  padding: 0;
+  overflow: hidden;
+}
+.destination-picture--winner,
+.destination-picture--detail {
+  flex: none;
+  height: 220px;
+}
+.destination-picture--detail {
+  border-radius: var(--radius-md);
+}
+.winner-card__text {
+  padding: 12px 16px 16px;
+}
+.winner {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.result-foot {
+  margin-top: 12px;
+}
+.count {
+  max-width: 160px;
+}
+.picture-choice {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  border: 0;
+}
+.picture-choice legend {
+  margin-bottom: 4px;
+  font-weight: 500;
+}
+.picture-choice__list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 8px;
+}
+.picture-choice__picture {
+  display: grid;
+  gap: 4px;
+  min-width: 0;
+  padding: 4px;
+  font: inherit;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 2px solid transparent;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+.picture-choice__picture[aria-pressed='true'] {
+  border-color: var(--accent);
+}
+.picture-choice__picture img {
+  width: 100%;
+  aspect-ratio: 16 / 10;
+  object-fit: cover;
+  border-radius: var(--radius-sm);
+}
+/* Only from 1024 px, as in the draft: the profile of the own first place beside the ranking. */
+.wide-only {
+  display: none;
+}
+@media (min-width: 1024px) {
+  .wide-only {
+    display: grid;
+  }
+}
+
+/* Photos (F8): fixed tiles and fixed stage, so nothing jumps while loading and paging (N8) */
+.photos {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 4px;
+}
+@media (min-width: 768px) {
+  .photos {
+    grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+    gap: 8px;
+  }
+}
+.photos button {
+  aspect-ratio: 1;
+  padding: 0;
+  overflow: hidden;
+  background: var(--sunk);
+  border: 0;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+.photos button:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.photos img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.large-picture {
+  position: relative;
+  height: min(54dvh, 520px);
+  overflow: hidden;
+  background: var(--sunk);
+  border-radius: var(--radius-md);
+}
+.large-picture img {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+.photo-progress {
+  position: fixed;
+  right: 12px;
+  bottom: calc(76px + env(safe-area-inset-bottom));
+  left: 12px;
+  z-index: 20;
+  display: grid;
+  gap: 8px;
+  max-width: 420px;
+  padding: 12px;
+  margin-left: auto;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-2, 0 4px 16px rgb(0 0 0 / 0.18));
+}
+@media (min-width: 768px) {
+  .photo-progress {
+    bottom: 16px;
+  }
+}
+.photo-progress .track {
+  height: 8px;
+  background: var(--sunk);
+  border-radius: 4px;
+}
+
+/* One line with ellipsis, so the stage does not shift while paging (N8) */
+.photo-info {
+  flex: 1 1 0;
+  min-width: 0;
+}
+
+/* Expenses (draft: expenses, receipts and history) */
+/* «not yet transferred» and the date take the same single line, so a transfer moves nothing (N8) */
+.list .center > .single-line {
+  display: block;
+}
+.balance--plus {
+  color: var(--ok);
+  font-weight: 600;
+}
+.balance--minus {
+  color: var(--crit);
+  font-weight: 600;
+}
+.ui-form__row.amount-row {
+  grid-template-columns: minmax(0, 1fr) 110px;
+}
+.align-right {
+  text-align: right;
+}
+.shares,
+.payers {
+  --row-space: 3px;
+  --row-inset: 0px;
+  display: grid;
+  gap: calc(2 * var(--row-space));
+}
+.shares > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 74px 110px;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+}
+.payers > li {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 130px;
+  gap: 8px;
+  align-items: center;
+  min-height: 44px;
+}
+.payers[hidden] {
+  display: none;
+}
+.shares .ui-input,
+.payers .ui-input {
+  text-align: right;
+  font-variant-numeric: tabular-nums;
+}
+.amount {
+  display: grid;
+  justify-items: end;
+}
+.bar {
+  display: grid;
+  gap: 14px;
+  margin-top: 16px;
+}
+.bar .track {
+  height: 10px;
+  margin-top: 4px;
+}
+.bar .track > span {
+  border-radius: 0 4px 4px 0;
+}
+.bar .percent {
+  width: 34px;
+  text-align: right;
+}
+.ui-card .ui-tile__value {
+  margin: 0;
+}
+.ui-card .ui-tile__value.total {
+  margin: 0 0 16px;
+}
+.ticked-off .center {
+  color: var(--ink-3);
+  text-decoration: line-through;
+}
+.outdated .center {
+  color: var(--ink-3);
+}
+/* Button inside a line of text, no higher than the line (N8). */
+.text-button {
+  padding: 0;
+  font: inherit;
+  line-height: inherit;
+  color: var(--accent-ink);
+  text-decoration: underline;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.list.refused {
+  --row-space: 12px;
+}
+.refused > li {
+  padding: var(--row-space) 0;
+}
+.refused .content {
+  margin: 0;
+  font: inherit;
+  white-space: pre-wrap;
+}
+.refused .picture {
+  max-width: 160px;
+  border-radius: var(--radius-md);
+}
+.ui-check.settlement {
+  width: 100%;
+  min-height: 44px;
+}
+.gap {
+  margin-top: 8px;
+}
+.caption {
+  margin-bottom: 4px;
+}
+.receipts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  min-height: 84px;
+}
+.receipt {
+  position: relative;
+  display: grid;
+  place-items: center;
+  align-content: center;
+  gap: 4px;
+  width: 84px;
+  height: 84px;
+  padding: 0;
+  overflow: hidden;
+  font-size: 12px;
+  color: var(--accent-ink);
+  background: var(--sunk);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-md);
+  cursor: pointer;
+}
+.receipt > img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.receipt > span {
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  display: grid;
+  place-items: center;
+  width: 22px;
+  height: 22px;
+  color: var(--ink);
+  background: var(--surface);
+  border: 1px solid var(--line-strong);
+  border-radius: 50%;
+}
+.receipt--new {
+  background: transparent;
+  border: 1px dashed var(--line-strong);
+}
+.receipt:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: 2px;
+}
+.history {
+  --row-space: 8px;
+  --row-inset: var(--row-space);
+}
+.history > li {
+  display: grid;
+  padding: var(--row-space) 0;
+  border-bottom: 1px solid var(--line-soft);
+}
+.history > li:last-child {
+  border-bottom: 0;
+}
+
+/* Interface on the phone from 320 px (docs/02-spec.md, interface decisions) */
+/* A child of a stack may shrink below its content; else a long line widens the whole page (N5). */
+.stack > * {
+  min-width: 0;
+}
+.button-row {
+  min-width: 0;
+}
+.button-row .center > .ui-note {
+  display: block;
+}
+
+/* Answers (F5.2): initials, name, status and pencil in fixed columns on one line; the note keeps its row (N8). */
+.list.list--responses {
+  --row-space: 4px;
+}
+.list--responses > li {
+  --stift: var(--control-height);
+  display: grid;
+  grid-template-columns: 28px minmax(0, 1fr) 88px var(--stift);
+  column-gap: 8px;
+  align-items: center;
+  padding: var(--row-space) 0;
+}
+.list--responses .center {
+  display: contents;
+}
+.list--responses > li > .initials {
+  grid-area: 1 / 1;
+}
+.list--responses .center > b {
+  grid-area: 1 / 2;
+}
+.list--responses .center > .ui-note {
+  grid-area: 2 / 2 / auto / -1;
+  display: block;
+}
+.list--responses > li > .response-badge {
+  grid-area: 1 / 3;
+  width: 88px;
+  min-width: 0;
+  padding: 0 6px;
+}
+.list--responses > li > .pencil {
+  grid-area: 1 / 4;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: var(--stift);
+  /* Rows with and without a pencil are equally high (N8). */
+  min-height: var(--stift);
+}
+@media (max-width: 767px) {
+  .list--responses > li {
+    --stift: 44px;
+  }
+}
+
+/* Buttons side by side (F4.1, N8): on the phone equally wide, one below the other or in one line, never offset. */
+.button-pair {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+.button-pair .hint {
+  flex: 1 1 100%;
+}
+@media (max-width: 767px) {
+  .button-pair {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    width: 100%;
+  }
+  /* Own rule: the :has() argument raises the specificity of a selector list. */
+  .ui-pagehead__actions:has(> .ui-btn + .ui-btn) {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 150px), 1fr));
+    width: 100%;
+  }
+  .button-pair.button-pair--stack {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .button-pair .hint {
+    grid-column: 1 / -1;
+  }
+  .button-pair .ui-btn {
+    justify-content: center;
+    width: 100%;
+  }
+  .ui-pagehead__actions:has(> .ui-btn + .ui-btn) .ui-btn {
+    justify-content: center;
+    width: 100%;
+  }
+}
+/* The line for an error comes below the buttons and keeps its place (N8). */
+.error-row {
+  margin-top: -8px;
+}
+
+/* Profile in a dialog (F4.2, N6): below 768 px the label stands over its text. */
+@media (max-width: 767px) {
+  .profile--full {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .profile--full dt {
+    padding-bottom: 0;
+    font-size: var(--type-caption-size);
+    line-height: var(--type-caption-line);
+  }
+  .profile--full dd {
+    padding-top: 0;
+    border-top: 0;
+  }
+}
+
+/* The form of a form dialog adds no box: head, body and foot lay out as children of the dialog. */
+.dialog-form {
+  display: contents;
+}
+/* Foot of a dialog: wraps instead of leaving the window, until the design system does it (F6.1, N4). */
+.ui-dialog__foot {
+  flex-wrap: wrap;
+}
+
+/* Foot of the side bar (N6): the person in one line, below it the buttons, which never shrink. */
+/* The foot is a grid: its rows may not grow with a long name. */
+.ui-side__foot > * {
+  min-width: 0;
+}
+.ui-side__row {
+  flex-wrap: wrap;
+}
+.side-person {
+  display: flex;
+  flex: 1 1 100%;
+  align-items: center;
+  gap: 8px;
+  min-width: 0;
+}
+.side-person > span:not(.initials) {
+  min-width: 0;
+}
+.ui-side__row > .ui-btn {
+  flex: none;
+}
+
+/* The tick of a tab takes its room in every state, so the tab keeps its height (N8). */
+.ui-tab .tick {
+  display: inline-flex;
+  height: 16px;
+  vertical-align: -3px;
+}
+
+/* A dialog body is a grid: its children shrink below their content instead of widening the dialog (N5). */
+.ui-dialog__body > * {
+  min-width: 0;
+}
+/* Lists of destinations: name and profile take one line each, the pencil stays in its column (N5). */
+.list--destinations .center > .ui-note {
+  display: block;
+}
+/* The six steps break a word only if the names do not fit side by side at all (N5). */
+.steps li {
+  min-width: 0;
+  overflow-wrap: break-word;
+  hyphens: auto;
+}
+
+/* Dialog «Neue Ausgabe» on the phone (F7.1, F7.14, N4, N8): category and date in one row, shorten names, receipt as a small button */
+.ui-form__row.pair-row {
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+}
+/* Ticks for whom without gaps between the rows: each row is a touch target of its own (N4). */
+.shares--simple {
+  grid-template-columns: repeat(auto-fill, minmax(120px, 1fr));
+  gap: 0 12px;
+}
+.shares--simple > li {
+  grid-template-columns: minmax(0, 1fr);
+}
+.shares .ui-check,
+.payers .ui-check {
+  min-width: 0;
+}
+.shares .ui-check .name,
+.payers .ui-check .name {
+  min-width: 0;
+}
+.receipts {
+  min-height: 0;
+}
+/* «Beleg» and its button in one row, like «Für» and its button; the receipts follow on the right. */
+.ui-form > div:has(> .receipts) {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 8px;
+}
+.ui-form > div > .caption {
+  margin-bottom: 0;
+}
+.ui-form > div > .receipts {
+  flex: 1;
+  justify-content: flex-end;
+}
+.receipt--new {
+  grid-auto-flow: column;
+  width: auto;
+  height: 44px;
+  padding: 0 14px;
+}
+/* The line for a note under the amount sits close to the fields (N8). */
+.ui-form > p.hint {
+  margin-block: -6px;
+}
+/* On the phone it holds two text lines in every state: longer text ends with an ellipsis, the full text is in its title. */
+@media (max-width: 767px) {
+  .ui-form > p.hint--rate {
+    display: -webkit-box;
+    -webkit-box-orient: vertical;
+    -webkit-line-clamp: 2;
+    line-clamp: 2;
+    height: calc(2 * var(--type-caption-line));
+    min-height: 0;
+    overflow: hidden;
+  }
+}
+/* Selects and inputs have the same size of text. */
+.ui-dialog select.ui-input {
+  font-size: var(--type-body-size);
+}
+@media (max-width: 767px) {
+  .ui-dialog select.ui-input {
+    font-size: 16px;
+  }
+}
+
+/* All destinations (F4.24 to F4.26, N5, N8): filter bar, cards and browsing in the details */
+.browse-airports {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  align-items: center;
+  min-width: 0;
+}
+/* The bold pressed state may not widen a chip and shift its neighbours (N8). */
+.browse-airports .ui-chip {
+  justify-content: center;
+  min-width: 4.5rem;
+}
+.browse-selects {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(140px, 1fr));
+  gap: 12px;
+}
+.browse-foot {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px 16px;
+  align-items: center;
+}
+/* The count line keeps exactly one line, with or without a text (N8): on the phone a row of its own
+   below the checkbox and «Reset», from 768 px between them. A wrapping count would move both. */
+.browse-count {
+  flex: 1 0 100%;
+  order: 1;
+  min-width: 0;
+  min-height: 24px;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.browse-foot > .ui-btn {
+  margin-left: auto;
+}
+@media (min-width: 768px) {
+  .browse-count {
+    flex: 1 1 0;
+    order: 0;
+  }
+  .browse-foot > .ui-btn {
+    margin-left: 0;
+  }
+}
+.browse-grid {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 16px;
+  padding: 0;
+  margin: 0;
+  list-style: none;
+}
+@media (min-width: 768px) {
+  .browse-grid {
+    grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  }
+}
+.browse-card {
+  position: relative;
+  display: flex;
+  min-width: 0;
+  overflow: hidden;
+  background: var(--surface);
+  border: 1px solid var(--line);
+  border-radius: var(--radius-lg);
+}
+.browse-card__open {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  min-width: 0;
+  padding: 0;
+  color: inherit;
+  text-align: left;
+  background: none;
+  border: 0;
+  cursor: pointer;
+}
+.browse-card__open:focus-visible {
+  outline: 2px solid var(--accent);
+  outline-offset: -2px;
+}
+.browse-card .browse-card__picture {
+  flex: none;
+  min-height: 0;
+  aspect-ratio: 16 / 9;
+}
+.browse-card__text {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 0;
+  padding: 12px 12px 8px;
+  overflow-wrap: anywhere;
+}
+.browse-card__summary {
+  display: -webkit-box;
+  margin-top: 4px;
+  overflow: hidden;
+  -webkit-line-clamp: 3;
+  line-clamp: 3;
+  -webkit-box-orient: vertical;
+}
+.browse-card__facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0 12px;
+  justify-content: space-between;
+  padding: 8px 12px 12px;
+  font-weight: 600;
+  border-top: 1px solid var(--line);
+}
+.browse-card > .ui-btn {
+  position: absolute;
+  right: 6px;
+  bottom: 6px;
+}
+.browse-card:has(> .ui-btn) .browse-card__facts {
+  padding-right: 52px;
+}
+/* The details keep their size from destination to destination, so the buttons stay put (N8). */
+.dialog--browse .ui-dialog__body {
+  height: min(70vh, 44rem);
+  align-content: start;
+}
+.browse-position {
+  text-align: center;
+  font-variant-numeric: tabular-nums;
+}
